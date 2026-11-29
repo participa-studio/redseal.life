@@ -134,8 +134,8 @@ h2.label {
 .sea .name a { color: inherit; text-decoration: none; }
 .sea .name span { color: var(--hull); }
 .sea .lede { margin: 0; max-width: 32rem; color: var(--on-sea); opacity: .9; }
-.portrait { margin: 1rem 0 0; background: var(--paper); padding: .6rem .6rem .5rem; box-shadow: 0 10px 30px rgba(0,0,0,.35); transform: rotate(-1.2deg); max-width: 26rem; }
-.portrait img, .portrait-slot { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.portrait { margin: 1rem 0 0; background: var(--paper); padding: .6rem .6rem .5rem; box-shadow: 0 10px 30px rgba(0,0,0,.35); transform: rotate(-1.2deg); max-width: 21rem; }
+.portrait img, .portrait-slot { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
 .portrait-slot { display: grid; place-items: center; background: var(--field); color: var(--muted); font: 400 .8rem/1 var(--mono); border: 1px dashed var(--rule); }
 .portrait figcaption { font: 400 .72rem/1.4 var(--mono); color: var(--muted); padding-top: .45rem; }
 @media (prefers-reduced-motion: no-preference) { .portrait { transition: transform .3s; } .portrait:hover { transform: rotate(0); } }
