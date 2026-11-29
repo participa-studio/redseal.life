@@ -107,44 +107,17 @@ h2.label {
 .foot { font: 400 .75rem/1.6 var(--mono); color: var(--muted); border-top: 1px solid var(--rule); padding-top: 1rem; display: grid; gap: .25rem; }
 .foot a { color: var(--muted); }
 
-/* Sea header: sky above a drawn horizon, layered swell, the boat's photo as a print laid over it. */
-:root { --sky: #c9d6da; --sea-1: #5f7f8c; --sea-2: #44636f; --sea-3: #2f4a55; --sea-4: #1f343d; --on-sea: #f3f5f4; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --sky: #1d2a30; --sea-1: #22363f; --sea-2: #192b33; --sea-3: #132229; --sea-4: #0d181d; } }
-:root[data-theme="dark"] { --sky: #1d2a30; --sea-1: #22363f; --sea-2: #192b33; --sea-3: #132229; --sea-4: #0d181d; }
-.sea {
-  position: relative;
-  overflow: hidden;
-  background: linear-gradient(to bottom, var(--sky) 0 30%, var(--sea-1) 30% 100%);
-  margin-top: calc(-1 * env(safe-area-inset-top, 0px));
-  padding-top: env(safe-area-inset-top, 0px);
-}
-.swell { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 70%; }
-.sea-inner {
-  position: relative;
-  max-width: 42rem;
-  margin: 0 auto;
-  padding-block: 1.5rem 2.5rem;
-  padding-left: max(16px, env(safe-area-inset-left, 0px));
-  padding-right: max(16px, env(safe-area-inset-right, 0px));
-  display: grid;
-  gap: 1rem;
-}
-.sea .nav a { color: var(--ink); border-color: transparent; }
-.sea .name { margin: 4.5rem 0 0; font: 800 clamp(3rem, 12vw, 5.5rem)/.9 var(--display); letter-spacing: -.025em; color: var(--on-sea); text-shadow: 0 1px 12px rgba(0,0,0,.25); }
-.sea .name a { color: inherit; text-decoration: none; }
-.sea .name span { color: var(--hull); }
-.sea .lede { margin: 0; max-width: 32rem; color: var(--on-sea); opacity: .9; }
-.portrait { margin: 1rem 0 0; background: var(--paper); padding: .6rem .6rem .5rem; box-shadow: 0 10px 30px rgba(0,0,0,.35); transform: rotate(-1.2deg); max-width: 21rem; }
-.portrait img, .portrait-slot { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
-.portrait-slot { display: grid; place-items: center; background: var(--field); color: var(--muted); font: 400 .8rem/1 var(--mono); border: 1px dashed var(--rule); }
-.portrait figcaption { font: 400 .72rem/1.4 var(--mono); color: var(--muted); padding-top: .45rem; }
-@media (prefers-reduced-motion: no-preference) { .portrait { transition: transform .3s; } .portrait:hover { transform: rotate(0); } }
+/* Cover: the boat photo edge to edge, centred on the hull; click opens the full photo. */
+.cover { margin: 0; }
+.cover-link { display: block; }
+.cover img { display: block; width: 100%; height: clamp(18rem, 62vh, 40rem); object-fit: cover; object-position: 50% 80%; }
+.cover-link:focus-visible { outline: 3px solid var(--hull); outline-offset: -3px; }
 
 /* Keeper: photo beside a short text, stacked on phones. */
-.keeper { display: grid; grid-template-columns: 9rem 1fr; gap: 1.25rem; align-items: start; }
+.keeper { display: grid; grid-template-columns: 7rem 1fr; gap: 1.25rem; align-items: start; }
 .keeper > * { min-width: 0; }
 .keeper-photo { margin: 0; }
-.keeper-photo img, .keeper-photo .portrait-slot { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.keeper-photo img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 50%; }
 .keeper-text { display: grid; gap: .75rem; }
 .keeper-text p { margin: 0; }
-@media (max-width: 30rem) { .keeper { grid-template-columns: 1fr; } .keeper-photo { max-width: 12rem; } }
+@media (max-width: 30rem) { .keeper { grid-template-columns: 5.5rem 1fr; gap: 1rem; } }
