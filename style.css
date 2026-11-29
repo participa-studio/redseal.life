@@ -122,15 +122,17 @@ h2.label {
   display: flex; align-items: center;
 }
 .pill {
+  --h: clamp(3.2rem, 7vw, 4.2rem);
   margin: 0; flex: none;
   background: #7e151a;
   border-radius: 999px;
-  padding: .8rem 1.6rem;
+  /* The words sit lower than the middle of the logo image; shift it up so the words run along the pill's centre line. */
+  padding: calc(.8rem - var(--h) * .074) 1.6rem calc(.8rem + var(--h) * .074);
   box-shadow: 0 0 0 4px var(--paper);
   line-height: 0;
 }
 .pill a { display: block; }
-.pill img { display: block; height: clamp(3.2rem, 7vw, 4.2rem); width: auto; }
+.pill img { display: block; height: var(--h); width: auto; }
 .pill a:focus-visible { outline: 2px solid #fff; outline-offset: 4px; border-radius: 999px; }
 
 /* Keeper: photo beside a short text, stacked on phones. */
