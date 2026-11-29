@@ -139,3 +139,12 @@ h2.label {
 .portrait-slot { display: grid; place-items: center; background: var(--field); color: var(--muted); font: 400 .8rem/1 var(--mono); border: 1px dashed var(--rule); }
 .portrait figcaption { font: 400 .72rem/1.4 var(--mono); color: var(--muted); padding-top: .45rem; }
 @media (prefers-reduced-motion: no-preference) { .portrait { transition: transform .3s; } .portrait:hover { transform: rotate(0); } }
+
+/* Keeper: photo beside a short text, stacked on phones. */
+.keeper { display: grid; grid-template-columns: 9rem 1fr; gap: 1.25rem; align-items: start; }
+.keeper > * { min-width: 0; }
+.keeper-photo { margin: 0; }
+.keeper-photo img, .keeper-photo .portrait-slot { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.keeper-text { display: grid; gap: .75rem; }
+.keeper-text p { margin: 0; }
+@media (max-width: 30rem) { .keeper { grid-template-columns: 1fr; } .keeper-photo { max-width: 12rem; } }
