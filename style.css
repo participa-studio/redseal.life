@@ -113,28 +113,25 @@ h2.label {
 .cover img { display: block; width: 100%; height: clamp(18rem, 62vh, 40rem); object-fit: cover; object-position: 50% 80%; }
 .cover-link:focus-visible { outline: 3px solid var(--hull); outline-offset: -3px; }
 
-/* Band: a brand-red strip across the full width under the cover; the logo pill sits on it and stands out above and below. */
-.band { background: #7e151a; height: 3rem; }
+/* Band: a brand-red strip across the full width under the cover, holding the brand. */
+.band { background: #7e151a; height: 3.2rem; }
 .band-inner {
   max-width: 42rem; height: 100%; margin: 0 auto;
   padding-left: max(16px, env(safe-area-inset-left, 0px));
   padding-right: max(16px, env(safe-area-inset-right, 0px));
   display: flex; align-items: center;
 }
-.pill {
-  --h: clamp(3.2rem, 7vw, 4.2rem);
-  margin: 0; flex: none;
-  background: #7e151a;
-  border-radius: 999px;
-  /* The words sit lower than the middle of the logo image; shift it up so the words run along the pill's centre line. */
-  padding: calc(.8rem - var(--h) * .12) 1.6rem calc(.8rem + var(--h) * .12);
-  box-shadow: 0 0 0 4px var(--paper);
-  line-height: 0;
-  transform: translateY(-.12rem);
+/* Brand on the band: the round shield with the wolf and seal on the left, standing out above and below; the words in white on the band itself. */
+.brand { margin: 0; line-height: 0; }
+.brand a { display: flex; align-items: center; gap: .9rem; text-decoration: none; }
+.shield {
+  flex: none; width: 5.25rem; aspect-ratio: 1; border-radius: 50%; overflow: hidden;
+  background: #fff; box-shadow: 0 0 0 4px var(--paper);
 }
-.pill a { display: block; }
-.pill img { display: block; height: var(--h); width: auto; }
-.pill a:focus-visible { outline: 2px solid #fff; outline-offset: 4px; border-radius: 999px; }
+.shield img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.wordmark { display: block; height: 2.1rem; width: auto; transform: translateY(-3%); }
+.brand a:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+@media (min-width: 40rem) { .shield { width: 6.25rem; } .wordmark { height: 2.4rem; } }
 
 /* Keeper: photo beside a short text, stacked on phones. */
 .keeper { display: grid; grid-template-columns: 7rem 1fr; gap: 1.25rem; align-items: start; }
