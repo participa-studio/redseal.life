@@ -113,10 +113,15 @@ h2.label {
 .cover img { display: block; width: 100%; height: clamp(18rem, 62vh, 40rem); object-fit: cover; object-position: 50% 80%; }
 .cover-link:focus-visible { outline: 3px solid var(--hull); outline-offset: -3px; }
 
+/* Identity row: circle mark, then the name beside it. */
+.identity { display: flex; align-items: flex-end; gap: 1rem; }
+.identity .name { margin: 0 0 .35rem; min-width: 0; }
+
 /* Brand mark: the white-circle mark, overlapping the bottom edge of the cover. */
 .brand-mark {
   width: 6.5rem; aspect-ratio: 1; border-radius: 50%;
   margin-top: calc(-3rem - 3.25rem);
+  flex: none;
   overflow: hidden; background: #fff;
   box-shadow: 0 0 0 5px var(--paper);
 }
