@@ -127,9 +127,10 @@ h2.label {
   background: #7e151a;
   border-radius: 999px;
   /* The words sit lower than the middle of the logo image; shift it up so the words run along the pill's centre line. */
-  padding: calc(.8rem - var(--h) * .074) 1.6rem calc(.8rem + var(--h) * .074);
+  padding: calc(.8rem - var(--h) * .12) 1.6rem calc(.8rem + var(--h) * .12);
   box-shadow: 0 0 0 4px var(--paper);
   line-height: 0;
+  transform: translateY(-.12rem);
 }
 .pill a { display: block; }
 .pill img { display: block; height: var(--h); width: auto; }
