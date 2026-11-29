@@ -169,3 +169,5 @@ h2.label {
 .gallery video.tall { object-fit: contain; max-width: 22rem; height: auto; margin-inline: auto; background: #000; }
 .gallery figure:has(video.tall) { grid-column: 1 / -1; }
 .prose .note { font: 400 .8rem/1.5 var(--mono); color: var(--muted); }
+.gallery .tall-embed { display: block; width: 100%; max-width: 22rem; aspect-ratio: 9 / 16; border: 0; margin-inline: auto; background: #000; }
+.gallery figure:has(.tall-embed) { grid-column: 1 / -1; text-align: center; }
