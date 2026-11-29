@@ -121,14 +121,15 @@ h2.label {
   padding-right: max(16px, env(safe-area-inset-right, 0px));
   display: flex; align-items: center;
 }
-/* Brand on the band: the round shield with the wolf and seal on the left, standing out above and below; the words in white on the band itself. */
+/* Brand on the band: a round red shield with the wolf and seal in white on the left, standing out above and below; the words in white on the band itself. */
 .brand { margin: 0; line-height: 0; }
 .brand a { display: flex; align-items: center; gap: .9rem; text-decoration: none; }
 .shield {
   flex: none; width: 5.25rem; aspect-ratio: 1; border-radius: 50%; overflow: hidden;
-  background: #fff; box-shadow: 0 0 0 4px var(--paper);
+  background: #7e151a;
+  display: grid; place-items: center;
 }
-.shield img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.shield img { display: block; width: 70%; height: 70%; object-fit: contain; }
 .wordmark { display: block; height: 2.1rem; width: auto; transform: translateY(-3%); }
 .brand a:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
 @media (min-width: 40rem) { .shield { width: 6.25rem; } .wordmark { height: 2.4rem; } }
