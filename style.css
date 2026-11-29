@@ -31,7 +31,7 @@ body {
 .wrap {
   max-width: 42rem;
   margin: 0 auto;
-  padding-block: 2.5rem 4rem;
+  padding-block: 3rem 4rem;
   padding-left: max(16px, env(safe-area-inset-left, 0px));
   padding-right: max(16px, env(safe-area-inset-right, 0px));
   display: grid;
@@ -113,18 +113,24 @@ h2.label {
 .cover img { display: block; width: 100%; height: clamp(18rem, 62vh, 40rem); object-fit: cover; object-position: 50% 80%; }
 .cover-link:focus-visible { outline: 3px solid var(--hull); outline-offset: -3px; }
 
-/* Name: the horizontal lockup in a brand-red pill, overlapping the bottom edge of the cover. */
+/* Band: a brand-red strip across the full width under the cover; the logo pill sits on it and stands out above and below. */
+.band { background: #7e151a; height: 3rem; }
+.band-inner {
+  max-width: 42rem; height: 100%; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex; align-items: center;
+}
 .pill {
-  margin: calc(-3rem - 2.6rem) 0 0;
-  justify-self: start;
+  margin: 0; flex: none;
   background: #7e151a;
   border-radius: 999px;
-  padding: .9rem 1.75rem;
-  box-shadow: 0 0 0 5px var(--paper);
+  padding: .8rem 1.6rem;
+  box-shadow: 0 0 0 4px var(--paper);
   line-height: 0;
 }
 .pill a { display: block; }
-.pill img { display: block; height: clamp(3.4rem, 7vw, 4.4rem); width: auto; }
+.pill img { display: block; height: clamp(3.2rem, 7vw, 4.2rem); width: auto; }
 .pill a:focus-visible { outline: 2px solid #fff; outline-offset: 4px; border-radius: 999px; }
 
 /* Keeper: photo beside a short text, stacked on phones. */
