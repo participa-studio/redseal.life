@@ -14,19 +14,29 @@
 <meta property="og:url" content="https://redseal.life/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap">
 <link rel="stylesheet" href="style.css">
 <script data-goatcounter="https://redseal.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
+<header class="cover">
+  <a class="cover-link" href="images/red-seal-first-visit-full.jpg" aria-label="Open the full photo of Red Seal">
+    <img src="images/red-seal-first-visit-full.jpg" width="1512" height="2016" alt="Red Seal, white steel hull dusted with snow, moored under a grey sky with her mast and rigging up">
+  </a>
+</header>
+<div class="band">
+  <div class="band-inner">
+    <h1 class="pill"><a href="./"><img src="images/red-seal-lockup.png" width="848" height="277" alt="Red Seal"></a></h1>
+  </div>
+</div>
 <main class="wrap">
 
   <header class="mast">
-    <p class="name"><a href="./">Red <span>Seal</span></a></p>
     <p class="lede">The log and the longer stories of Red Seal, a steel sailing boat built in 1997: the refit, the sailing, and what life on board teaches.</p>
     <nav class="nav" aria-label="Sections">
       <a href="#log">Log</a>
       <a href="#boat">The boat</a>
+      <a href="#keeper">Keeper</a>
       <a href="#elsewhere">Elsewhere</a>
     </nav>
   </header>
@@ -35,8 +45,9 @@
     <h2 class="label" id="log-h">Log</h2>
     <ol class="entries" reversed>
       <li>
-        <time datetime="2026-11-29">29 Nov 2026</time>
-        <div>
+        <a href="log/2026-11-29-a-place-for-longer-stories/" tabindex="-1" aria-hidden="true"><div class="thumb ph">Cover</div></a>
+        <div class="meta">
+          <time datetime="2026-11-29">29 Nov 2026</time>
           <a href="log/2026-11-29-a-place-for-longer-stories/">A place for longer stories</a>
           <p>Why Red Seal has a home of her own on the web.</p>
         </div>
@@ -48,14 +59,32 @@
     <h2 class="label" id="boat-h">The boat</h2>
     <table class="particulars">
       <tr><th scope="row">Design</th><td>Van de Stadt Zeehond (Seal) 36, Design 260</td></tr>
-      <tr><th scope="row">Hull</th><td>No. 256, steel</td></tr>
+      <tr><th scope="row">Hull</th><td>No. 256 of 286 plan sets, steel</td></tr>
+      <tr><th scope="row">Builder</th><td>Hermanus van Middelkoop, amateur self-build</td></tr>
+      <tr><th scope="row">Built</th><td>Kampen, 1993–1996</td></tr>
+      <tr><th scope="row">First season</th><td>1997</td></tr>
       <tr><th scope="row">Rig</th><td>Cutter</td></tr>
-      <tr><th scope="row">Built</th><td>1997</td></tr>
       <tr><th scope="row">LOA</th><td>11.52 m</td></tr>
       <tr><th scope="row">Beam</th><td>3.65 m</td></tr>
       <tr><th scope="row">Draught</th><td>1.65 m</td></tr>
+      <tr><th scope="row">Engine</th><td>Volvo Penta MD22L diesel, 48 hp (35 kW)</td></tr>
       <tr><th scope="row">Home waters</th><td>The Netherlands</td></tr>
     </table>
+  </section>
+
+  <section id="keeper" aria-labelledby="keeper-h">
+    <h2 class="label" id="keeper-h">Keeper</h2>
+    <div class="keeper">
+      <figure class="keeper-photo">
+        <img src="images/keeper.jpg" width="600" height="600" alt="Bernardo in a red jacket and sunglasses in Red Seal's companionway, the cabin lit warm behind him" loading="lazy">
+      </figure>
+      <div class="keeper-text">
+        <p>I am Bernardo van de Schepop, a designer based in the Netherlands, and I keep Red Seal.</p>
+        <p>The plan, as far as I can, is to grow old with her. A lot needs to happen, but Seal and I are working on it. I am preparing her to be autonomous and homely, so I can make my crossings with quality of life: working stowage systems, learning food preservation techniques and, of course, learning to sail her well.</p>
+        <p>As I gain confidence at sea, I hold some passage ambitions: sailing her to the North Sea and, if I manage to prepare myself, further north, maybe Spitsbergen. And, eventually, to cross with her all the way south to Ilhabela, Paraty, Ubatuba and the region, in Brazil. We will see. One year at a time.</p>
+        <p>My personal ocean log is at <a href="https://www.instagram.com/be.come.ocean/">@be.come.ocean</a>.</p>
+      </div>
+    </div>
   </section>
 
   <section id="elsewhere" aria-labelledby="else-h">
