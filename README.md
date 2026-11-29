@@ -13,4 +13,4 @@ Website: https://redseal.life
 
 ## Licence
 
-Text is licensed under CC BY-SA 4.0 unless stated otherwise. See `LICENSE.txt`. Photos and the name Red Seal are not covered.
+Text is licensed under CC BY 4.0 unless stated otherwise. See `LICENSE.txt`. Photos and the name Red Seal are not covered.
