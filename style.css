@@ -150,7 +150,9 @@ h2.label {
 /* Post photos with captions: two across, one on phones. */
 .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; }
 .gallery figure { margin: 0; min-width: 0; }
-.gallery img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+/* Photos keep the proportion they were made in (square, 4:5, landscape), never cropped. */
+.gallery { align-items: start; }
+.gallery img { display: block; width: auto; max-width: 100%; height: auto; max-height: 85vh; margin-inline: auto; }
 .gallery figcaption { font: 400 .78rem/1.5 var(--mono); color: var(--muted); margin-top: .4rem; }
 
 /* Log list: each entry shows its cover. */
