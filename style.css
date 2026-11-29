@@ -4,21 +4,21 @@
   --ink: #15191b;
   --muted: #5a6468;
   --rule: #cfd6d6;
-  --hull: #b3202a;
+  --hull: #7e151a;
   --field: #e6ebea;
-  --display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --display: "Barlow", "DIN Alternate", "Helvetica Neue", Arial, sans-serif;
   --text: "Source Serif 4", Georgia, "Times New Roman", serif;
   --mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --paper: #101416; --ink: #e9eded; --muted: #9aa6aa; --rule: #2a3236;
-    --hull: #e2565c; --field: #1a2024; color-scheme: dark;
+    --hull: #e0646b; --field: #1a2024; color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
   --paper: #101416; --ink: #e9eded; --muted: #9aa6aa; --rule: #2a3236;
-  --hull: #e2565c; --field: #1a2024; color-scheme: dark;
+  --hull: #e0646b; --field: #1a2024; color-scheme: dark;
 }
 
 * { box-sizing: border-box; }
@@ -44,12 +44,12 @@ a:focus-visible { outline: 2px solid var(--hull); outline-offset: 3px; }
 /* Masthead */
 .mast { display: grid; gap: .75rem; }
 .mast .name {
-  font: 800 clamp(2.6rem, 9vw, 4rem)/.95 var(--display);
-  letter-spacing: -.02em;
+  font: 600 clamp(2.6rem, 9vw, 4rem)/.95 var(--display);
+  letter-spacing: -.005em;
   margin: 0;
   text-wrap: balance;
 }
-.mast .name a { color: var(--ink); text-decoration: none; }
+.mast .name a { color: var(--hull); text-decoration: none; }
 .mast .name span { color: var(--hull); }
 .mast .lede { margin: 0; max-width: 34rem; color: var(--muted); }
 .nav { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; font: 500 .8rem/1.4 var(--mono); text-transform: uppercase; letter-spacing: .06em; }
@@ -89,7 +89,7 @@ h2.label {
 
 /* Entry page */
 .entry-head { display: grid; gap: 1rem; }
-.entry-head h1 { margin: 0; font: 800 clamp(1.9rem, 6vw, 2.75rem)/1.05 var(--display); letter-spacing: -.015em; text-wrap: balance; }
+.entry-head h1 { margin: 0; font: 700 clamp(1.9rem, 6vw, 2.75rem)/1.05 var(--display); letter-spacing: -.015em; text-wrap: balance; }
 .logfields { display: grid; grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr)); gap: 1px; background: var(--rule); border: 1px solid var(--rule); font: 400 .8rem/1.4 var(--mono); }
 .logfields div { background: var(--field); padding: .5rem .65rem; min-width: 0; }
 .logfields dt { color: var(--muted); text-transform: uppercase; letter-spacing: .08em; font-size: .68rem; }
@@ -113,16 +113,14 @@ h2.label {
 .cover img { display: block; width: 100%; height: clamp(18rem, 62vh, 40rem); object-fit: cover; object-position: 50% 80%; }
 .cover-link:focus-visible { outline: 3px solid var(--hull); outline-offset: -3px; }
 
-/* Brand mark: a round placeholder that overlaps the bottom edge of the cover. Swap the span for <img src="images/brand-mark.svg" alt="Red Seal"> when the artwork exists. */
+/* Brand mark: the white-circle mark, overlapping the bottom edge of the cover. */
 .brand-mark {
   width: 6.5rem; aspect-ratio: 1; border-radius: 50%;
   margin-top: calc(-3rem - 3.25rem);
-  display: grid; place-items: center; overflow: hidden;
-  background: var(--paper); border: 2px dashed var(--hull);
-  box-shadow: 0 0 0 6px var(--paper);
-  font: 500 .68rem/1.25 var(--mono); text-transform: uppercase; letter-spacing: .1em; text-align: center; color: var(--hull);
+  overflow: hidden; background: #fff;
+  box-shadow: 0 0 0 5px var(--paper);
 }
-.brand-mark img { width: 100%; height: 100%; object-fit: cover; }
+.brand-mark img { display: block; width: 100%; height: 100%; object-fit: cover; }
 
 /* Keeper: photo beside a short text, stacked on phones. */
 .keeper { display: grid; grid-template-columns: 7rem 1fr; gap: 1.25rem; align-items: start; }
