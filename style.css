@@ -165,7 +165,7 @@ h2.label {
 /* Videos in posts, and Bernardo's notes on edited images. */
 .gallery video, .prose video { display: block; width: 100%; height: auto; background: var(--field); }
 .gallery video { aspect-ratio: 3 / 2; object-fit: cover; }
-/* Upright phone videos (Instagram reels) keep their own 9:16 shape. */
-.gallery video.tall { aspect-ratio: 9 / 16; object-fit: contain; max-width: 22rem; margin-inline: auto; background: #000; }
+/* Upright phone videos keep their own shape (9:16 reels, 3:4 clips); the ratio is set on each video. */
+.gallery video.tall { object-fit: contain; max-width: 22rem; height: auto; margin-inline: auto; background: #000; }
 .gallery figure:has(video.tall) { grid-column: 1 / -1; }
 .prose .note { font: 400 .8rem/1.5 var(--mono); color: var(--muted); }
