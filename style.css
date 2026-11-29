@@ -1,0 +1,108 @@
+/* Red Seal · ship's log layout: one narrow reading column, log fields in mono, hull red as the only accent. */
+:root {
+  --paper: #f3f5f4;
+  --ink: #15191b;
+  --muted: #5a6468;
+  --rule: #cfd6d6;
+  --hull: #b3202a;
+  --field: #e6ebea;
+  --display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --text: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #101416; --ink: #e9eded; --muted: #9aa6aa; --rule: #2a3236;
+    --hull: #e2565c; --field: #1a2024; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #101416; --ink: #e9eded; --muted: #9aa6aa; --rule: #2a3236;
+  --hull: #e2565c; --field: #1a2024; color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 1.0625rem/1.65 var(--text);
+}
+.wrap {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding-block: 2.5rem 4rem;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid;
+  gap: 3rem;
+}
+a { color: var(--hull); text-underline-offset: .18em; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--hull); outline-offset: 3px; }
+
+/* Masthead */
+.mast { display: grid; gap: .75rem; }
+.mast .name {
+  font: 800 clamp(2.6rem, 9vw, 4rem)/.95 var(--display);
+  letter-spacing: -.02em;
+  margin: 0;
+  text-wrap: balance;
+}
+.mast .name a { color: var(--ink); text-decoration: none; }
+.mast .name span { color: var(--hull); }
+.mast .lede { margin: 0; max-width: 34rem; color: var(--muted); }
+.nav { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; font: 500 .8rem/1.4 var(--mono); text-transform: uppercase; letter-spacing: .06em; }
+.nav a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--rule); }
+.nav a:hover { border-color: var(--hull); }
+
+/* Section labels */
+h2.label {
+  margin: 0 0 1rem;
+  font: 600 .75rem/1.2 var(--mono);
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  color: var(--muted);
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: .5rem;
+}
+
+/* Particulars: a ship's register table */
+.particulars { width: 100%; border-collapse: collapse; font: 400 .9rem/1.5 var(--mono); font-variant-numeric: tabular-nums; }
+.particulars th { text-align: left; font-weight: 400; color: var(--muted); padding: .35rem 1rem .35rem 0; width: 9rem; vertical-align: top; }
+.particulars td { padding: .35rem 0; }
+.particulars tr + tr { border-top: 1px dashed var(--rule); }
+
+/* Log index */
+.entries { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+.entries li { display: grid; grid-template-columns: 7.5rem 1fr; gap: 1rem; padding: .85rem 0; border-bottom: 1px dashed var(--rule); }
+.entries time { font: 400 .85rem/1.6 var(--mono); color: var(--muted); font-variant-numeric: tabular-nums; }
+.entries a { font: 700 1.15rem/1.35 var(--display); color: var(--ink); text-decoration: none; }
+.entries a:hover { color: var(--hull); }
+.entries p { margin: .2rem 0 0; color: var(--muted); font-size: .95rem; }
+.entries div { min-width: 0; }
+@media (max-width: 30rem) { .entries li { grid-template-columns: 1fr; gap: .2rem; } }
+
+/* Elsewhere */
+.elsewhere { list-style: none; margin: 0; padding: 0; display: grid; gap: .4rem; font: 400 .95rem/1.5 var(--mono); }
+.elsewhere span { color: var(--muted); display: inline-block; min-width: 7rem; }
+
+/* Entry page */
+.entry-head { display: grid; gap: 1rem; }
+.entry-head h1 { margin: 0; font: 800 clamp(1.9rem, 6vw, 2.75rem)/1.05 var(--display); letter-spacing: -.015em; text-wrap: balance; }
+.logfields { display: grid; grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr)); gap: 1px; background: var(--rule); border: 1px solid var(--rule); font: 400 .8rem/1.4 var(--mono); }
+.logfields div { background: var(--field); padding: .5rem .65rem; min-width: 0; }
+.logfields dt { color: var(--muted); text-transform: uppercase; letter-spacing: .08em; font-size: .68rem; }
+.logfields dd { margin: .15rem 0 0; font-variant-numeric: tabular-nums; }
+.prose { display: grid; gap: 1.1rem; }
+.prose p { margin: 0; max-width: 65ch; }
+.prose h2 { margin: .75rem 0 0; font: 700 1.3rem/1.25 var(--display); }
+.prose figure { margin: .5rem 0; }
+.prose figure img { width: 100%; height: auto; display: block; }
+.prose figcaption { font: 400 .8rem/1.5 var(--mono); color: var(--muted); margin-top: .4rem; }
+.prose blockquote { margin: 0; padding-left: 1rem; border-left: 3px solid var(--hull); font-style: italic; }
+.draft { font: 500 .75rem/1.4 var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--hull); }
+.embed { aspect-ratio: 16 / 9; width: 100%; max-width: 100%; border: 0; background: var(--field); }
+
+.foot { font: 400 .75rem/1.6 var(--mono); color: var(--muted); border-top: 1px solid var(--rule); padding-top: 1rem; display: grid; gap: .25rem; }
+.foot a { color: var(--muted); }
