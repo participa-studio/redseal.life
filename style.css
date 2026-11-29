@@ -159,3 +159,8 @@ h2.label {
 .entries .thumb.ph { padding: .25rem; font-size: .62rem; }
 .entries .meta { display: grid; gap: .1rem; }
 @media (max-width: 30rem) { .entries li { grid-template-columns: 6rem 1fr; gap: .9rem; } }
+
+/* Videos in posts, and Bernardo's notes on edited images. */
+.gallery video, .prose video { display: block; width: 100%; height: auto; background: var(--field); }
+.gallery video { aspect-ratio: 3 / 2; object-fit: cover; }
+.prose .note { font: 400 .8rem/1.5 var(--mono); color: var(--muted); }
