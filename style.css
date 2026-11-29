@@ -141,3 +141,20 @@ h2.label {
 .keeper-text { display: grid; gap: .75rem; }
 .keeper-text p { margin: 0; }
 @media (max-width: 30rem) { .keeper { grid-template-columns: 5.5rem 1fr; gap: 1rem; } }
+
+/* Placeholders for photos not yet chosen. */
+.ph { display: grid; place-items: center; width: 100%; aspect-ratio: 3 / 2; background: var(--field); border: 1px dashed var(--rule); color: var(--muted); font: 400 .75rem/1.3 var(--mono); text-align: center; padding: 1rem; }
+.cover .ph { aspect-ratio: auto; height: clamp(14rem, 50vh, 32rem); border: 0; border-bottom: 1px dashed var(--rule); }
+
+/* Post photos with captions: two across, one on phones. */
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; }
+.gallery figure { margin: 0; min-width: 0; }
+.gallery img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+.gallery figcaption { font: 400 .78rem/1.5 var(--mono); color: var(--muted); margin-top: .4rem; }
+
+/* Log list: each entry shows its cover. */
+.entries li { grid-template-columns: 8rem 1fr; align-items: start; }
+.entries .thumb { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.entries .thumb.ph { padding: .25rem; font-size: .62rem; }
+.entries .meta { display: grid; gap: .1rem; }
+@media (max-width: 30rem) { .entries li { grid-template-columns: 6rem 1fr; gap: .9rem; } }
