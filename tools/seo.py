@@ -4,8 +4,8 @@ os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 SITE='https://redseal.life'
 
 ALT = {
-'2026-03-13-log-002-1':'Van de Stadt Design 260, Seal 36: sail plan, profile and deck layout, with steel hull, 9.25 tonnes displacement, centre cockpit and ocean capable noted',
-'2026-03-13-log-002-2':'A Seal 36 sailing close-hauled under main and genoa in a grey sea, a Dutch flag at the stern',
+'2026-03-14-log-002-1':'Van de Stadt Design 260, Seal 36: sail plan, profile and deck layout, with steel hull, 9.25 tonnes displacement, centre cockpit and ocean capable noted',
+'2026-03-14-log-002-2':'A Seal 36 sailing close-hauled under main and genoa in a grey sea, a Dutch flag at the stern',
 '2026-03-21-log-003-1':'The bow of SEAL, a white steel Seal 36, with her anchor in the bow roller and the forestays above',
 '2026-03-24-log-005-1':'A man in a red jacket and red hat crouching at the mast, coiling a halyard before the haul-out in Flensburg',
 '2026-03-24-log-005-2':'SEAL, the white steel Seal 36, moored in Flensburg harbour before the haul-out',
@@ -34,7 +34,7 @@ BASE = ['Red Seal','redseal.life','Van de Stadt','Van de Stadt Seal 36','Seal 36
 
 EXTRA = {
 '2026-02-13-i-flew-north-to-meet-her':['buying a sailing boat','second-hand yacht','boat viewing','Flensburg','Germany','Seal 36 for sale'],
-'2026-03-13-i-put-a-down-payment':['buying a boat','down payment','motion comfort ratio','capsize screening ratio','centre cockpit','bluewater boat','ocean capable','heavy displacement'],
+'2026-03-14-i-put-a-down-payment':['buying a boat','down payment','motion comfort ratio','capsize screening ratio','centre cockpit','bluewater boat','ocean capable','heavy displacement'],
 '2026-03-21-the-zeehond-36-it-is':['flush deck','centre cockpit','aft cabin','pre-purchase survey','boat survey','hull 256','Van de Stadt designs'],
 '2026-03-24-haul-out-day':['haul-out','slipway','boat survey','hull survey','steel hull thickness','bow thruster','antifouling','Flensburg','fishermen’s harbour'],
 '2026-04-17-why-red-seal':['boat name','boat naming','naming a boat','urucum','Bixa orellana','annatto','Tupi','Brazilian roots','Foca'],
