@@ -85,7 +85,9 @@ h2.label {
 
 /* Elsewhere */
 .elsewhere { list-style: none; margin: 0; padding: 0; display: grid; gap: .4rem; font: 400 .95rem/1.5 var(--mono); }
-.elsewhere span { color: var(--muted); display: inline-block; min-width: 7rem; }
+.elsewhere span { color: var(--muted); display: inline-flex; align-items: center; gap: .45rem; min-width: 7rem; }
+.elsewhere .ico { width: 1.05em; height: 1.05em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; }
+.elsewhere .ico .dot { fill: currentColor; stroke: none; }
 
 /* Entry page */
 .entry-head { display: grid; gap: 1rem; }
