@@ -14,3 +14,9 @@ Website: https://redseal.life
 ## Licence
 
 Text is licensed under CC BY 4.0 unless stated otherwise. See `LICENSE.txt`. Photos and the name Red Seal are not covered.
+
+## Search metadata
+
+After adding or changing an entry, run `python3 tools/seo.py`. It rewrites each page's
+description, keywords, Open Graph and structured data, and rebuilds `sitemap.xml` and `feed.xml`.
+Keywords per entry live in the `EXTRA` table at the top of the script.
