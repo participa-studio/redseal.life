@@ -55,7 +55,7 @@ EXTRA = {
 
 OVR={'2026-04-24-bringing-her-home':'Delivery passage from Flensburg to Monnickendam, 24 to 28 April 2026: about 342 nautical miles in five days, through the Kiel Canal and across the German Bight.',
 '2026-07-12-after-and-before':'I could not help it. I decided to standardise all of Red Seal\u2019s documentation, putting my visual design skills and the son-of-a-librarian legacy to work.',
-'2026-11-30-registering-a-pleasure-boat-in-the-netherlands':'Registering a pleasure boat in the Netherlands with Kadaster: forms, documents, cost, timing, the brandmerk and the inspection. The guide I wanted before I began.'}
+'2026-11-30-registering-a-pleasure-boat-in-the-netherlands':'Registering a pleasure boat in the Netherlands with Kadaster: forms, documents, cost, timing, the brandmerk and the inspection. The guide I was looking for before it all began.'}
 def strip_tags(s): return html.unescape(re.sub(r'<[^>]+>','',s))
 def noemoji(s): return re.sub(r'\s+',' ',re.sub(r'[\U0001F000-\U0001FFFF☀-➿️‍]','',s)).strip()
 
