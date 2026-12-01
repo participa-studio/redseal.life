@@ -234,3 +234,13 @@ a.ch:hover { color: var(--hull); }
 .entries .ch .ico .dot { fill: currentColor; stroke: none; }
 /* Blog-only entries: the Red Seal waves turned diagonal and thickened to fill the same square as the other icons. */
 .entries .ch-web { width: 1.05em; height: 1.05em; background: var(--muted); -webkit-mask: url(images/brand/waves-icon.png) center / contain no-repeat; mask: url(images/brand/waves-icon.png) center / contain no-repeat; }
+
+/* Note box: the sentence, then a key to the icons used in the log list. */
+.lede-note p { margin: 0; }
+.lede-note .key { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem 0; margin-top: .75rem; }
+.lede-note .key > span { display: inline-flex; align-items: center; gap: .45rem; }
+.lede-note .key > span + span::before { content: "\00B7"; margin: 0 .8rem; }
+.lede-note .key .ico { width: 1.05em; height: 1.05em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; }
+.lede-note .key .ico .dot { fill: currentColor; stroke: none; }
+.lede-note .key .ico-web { display: inline-block; background: currentColor; -webkit-mask: url(images/brand/waves-icon.png) center / contain no-repeat; mask: url(images/brand/waves-icon.png) center / contain no-repeat; }
+@media (max-width: 30rem) { .lede-note .key { flex-direction: column; align-items: flex-start; } .lede-note .key > span + span::before { content: none; } }
