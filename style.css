@@ -107,7 +107,7 @@ h2.label {
 .logfields dt { color: var(--muted); text-transform: uppercase; letter-spacing: .08em; font-size: .68rem; }
 .logfields dd { margin: .15rem 0 0; font-variant-numeric: tabular-nums; }
 .prose { display: grid; gap: 1.1rem; }
-.prose p { margin: 0; max-width: 65ch; }
+.prose p { margin: 0; }
 .prose h2 { margin: .75rem 0 0; font: 700 1.3rem/1.25 var(--display); }
 .prose figure { margin: .5rem 0; }
 .prose figure img { width: 100%; height: auto; display: block; }
@@ -189,7 +189,7 @@ body:not(.home) .band { position: relative; z-index: 1; }
 .gallery video { display: block; width: 100%; height: auto; background: #000; }
 /* Upright phone videos keep their own shape (9:16 reels, 3:4 clips); the ratio is set on each video. */
 /* Upright videos fill the width on phones; on larger screens they stop at the screen height so the controls stay visible. */
-.gallery video.tall { width: min(100%, calc(90vh * var(--r))); height: auto; margin-inline: auto; }
+.gallery video.tall { width: min(100%, calc(90vh * var(--r))); height: auto; margin-inline: 0; }
 .prose .note { font: 400 .8rem/1.5 var(--mono); color: var(--muted); }
-.gallery .tall-embed { display: block; width: 100%; max-width: calc(90vh * 9 / 16); aspect-ratio: 9 / 16; border: 0; margin-inline: auto; background: #000; }
-.gallery figure:has(.tall-embed) { text-align: center; }
+.gallery .tall-embed { display: block; width: 100%; max-width: calc(90vh * 9 / 16); aspect-ratio: 9 / 16; border: 0; margin-inline: 0; background: #000; }
+.gallery figure:has(.tall-embed) { text-align: left; }
