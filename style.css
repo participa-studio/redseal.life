@@ -147,7 +147,7 @@ h2.label {
 .home .shield { width: 8.5rem; }
 .home .wordmark { height: 3rem; }
 .home .wrap { padding-top: 4.5rem; }
-@media (min-width: 40rem) { .home .shield { width: 12.5rem; } .home .wordmark { height: 4.2rem; } .home .brand a { gap: .6rem; } .home .mast .lede { margin-left: calc(12.5rem + .6rem); } }
+@media (min-width: 40rem) { .home .shield { width: 12.5rem; } .home .wordmark { height: 4.2rem; } .home .brand a { gap: .6rem; } .home .mast .lede { margin: -3.25rem 0 1.75rem calc(12.5rem + .6rem); } }
 
 /* Keeper: photo beside a short text, stacked on phones. */
 .keeper { display: grid; grid-template-columns: 7rem 1fr; gap: 1.25rem; align-items: start; }
