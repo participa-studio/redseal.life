@@ -150,11 +150,15 @@ body:not(.home) .band { position: relative; z-index: 1; }
 .brand a:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
 @media (min-width: 40rem) { .shield { width: 6.25rem; } .wordmark { height: 2.4rem; } }
 /* Front page: band and shield at double height. */
-.home .band { height: 6.4rem; }
-.home .shield { width: 8.5rem; }
-.home .wordmark { height: 3rem; }
+/* Front page: one set of proportions on every screen (band 6.4, shield 12.5, words 4.2),
+   scaled down together on narrow screens so the ears always rise above the band. */
+.home { --u: min(1rem, calc((100vw - 32px) / 30.6)); }
+.home .band { height: calc(6.4 * var(--u)); }
+.home .shield { width: calc(12.5 * var(--u)); }
+.home .wordmark { height: calc(4.2 * var(--u)); }
+.home .brand a { gap: calc(.6 * var(--u)); }
 .home .wrap { padding-top: 4.5rem; }
-@media (min-width: 40rem) { .home .shield { width: 12.5rem; } .home .wordmark { height: 4.2rem; } .home .brand a { gap: .6rem; } .home .mast .lede { margin: -3.25rem 0 1.75rem calc(12.5rem + .6rem); } }
+@media (min-width: 40rem) { .home .mast .lede { margin: -3.25rem 0 1.75rem calc(12.5rem + .6rem); } }
 
 /* Keeper: photo beside a short text, stacked on phones. */
 .keeper { display: grid; grid-template-columns: 9rem 1fr; gap: 1.25rem; align-items: start; }
