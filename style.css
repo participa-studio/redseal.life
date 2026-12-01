@@ -171,8 +171,8 @@ body:not(.home) .band { position: relative; z-index: 1; }
 /* Photo top lines up with the top of the first line of text (the extra line spacing sits above the letters). */
 .keeper-photo { margin: 0; }
 .keeper-photo img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 50% / 33.333%; }
-/* The first line of text starts where the pill's top curve ends (half the photo width down); the space above is left open. */
-.keeper-text { display: grid; gap: 1.1rem; margin-top: calc(4.5rem - .47em - 1.557rem - .35rem); }
+/* Computers: the top wave lines up with the top of the pill. Phones: the first line of text starts where the pill's top curve ends. */
+.keeper-text { display: grid; gap: 1.1rem; margin-top: 0; }
 /* The two waves from the Red Seal mark, drawn as a thin outline, frame the Crew text: as in the mark below, flipped above. */
 .flourish { display: block; width: 4.83rem; aspect-ratio: 335 / 108; background: var(--muted); -webkit-mask: url(images/brand/waves-outline.png) center / contain no-repeat; mask: url(images/brand/waves-outline.png) center / contain no-repeat; }
 .flourish-top { transform: scaleY(-1); margin-bottom: -.75rem; }
