@@ -39,8 +39,9 @@ body {
   display: grid;
   gap: 3rem;
 }
-a { color: var(--hull); text-underline-offset: .18em; }
-a:hover { text-decoration-thickness: 2px; }
+/* All links: white (dark text in light mode) with a thin grey underline that turns red on hover, as in the menu. */
+a { color: var(--note-link, var(--ink)); text-decoration: underline; text-decoration-color: var(--rule); text-decoration-thickness: 1px; text-underline-offset: .2em; }
+a:hover { text-decoration-color: var(--hull); }
 a:focus-visible { outline: 2px solid var(--hull); outline-offset: 3px; }
 
 /* Masthead */
@@ -55,10 +56,8 @@ a:focus-visible { outline: 2px solid var(--hull); outline-offset: 3px; }
 .mast .name span { color: var(--hull); }
 .mast .lede { margin: 0; max-width: 34rem; color: var(--muted); }
 .mast .lede-note { margin: 0; max-width: none; border: 1px dashed var(--rule); padding: .75rem .9rem; color: var(--muted); font: 400 .875rem/1.6 var(--mono); }
-.mast .lede-note a { color: var(--note-link, var(--ink)); text-decoration-color: var(--rule); text-decoration-thickness: 1px; text-underline-offset: .2em; }
-.mast .lede-note a:hover { text-decoration-color: currentColor; }
 .nav { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; font: 500 .8rem/1.4 var(--mono); text-transform: uppercase; letter-spacing: .06em; }
-.nav a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--rule); }
+.nav a { color: var(--note-link, var(--ink)); text-decoration: none; border-bottom: 1px solid var(--rule); }
 .nav a:hover { border-color: var(--hull); }
 
 /* Section labels */
@@ -82,8 +81,8 @@ h2.label {
 .entries { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
 .entries li { display: grid; grid-template-columns: 7.5rem 1fr; gap: 1rem; padding: .85rem 0; border-bottom: 1px dashed var(--rule); }
 .entries time { font: 400 .85rem/1.6 var(--mono); color: var(--muted); font-variant-numeric: tabular-nums; }
-.entries a { font: 700 1.15rem/1.35 var(--display); color: var(--ink); text-decoration: none; }
-.entries a:hover { color: var(--hull); }
+.entries a { font: 700 1.15rem/1.35 var(--display); text-decoration-color: transparent; }
+.entries a:hover { text-decoration-color: var(--hull); }
 .entries p { margin: .2rem 0 0; color: var(--muted); font-size: .95rem; }
 .entries div { min-width: 0; }
 @media (max-width: 30rem) { .entries li { grid-template-columns: 1fr; gap: .2rem; } }
@@ -113,7 +112,6 @@ h2.label {
 .embed { aspect-ratio: 16 / 9; width: 100%; max-width: 100%; border: 0; background: var(--field); }
 
 .foot { font: 400 .75rem/1.6 var(--mono); color: var(--muted); border-top: 1px solid var(--rule); padding-top: 1rem; display: grid; gap: .25rem; }
-.foot a { color: var(--muted); }
 
 /* Cover: the boat photo edge to edge, centred on the hull; click opens the full photo. */
 .cover { margin: 0; position: relative; }
