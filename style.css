@@ -232,5 +232,5 @@ body > .band:first-child { margin-top: 1.25rem; }
 a.ch:hover { color: var(--hull); }
 .entries .ch .ico { width: 1.05em; height: 1.05em; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; }
 .entries .ch .ico .dot { fill: currentColor; stroke: none; }
-/* Blog-only entries: the Red Seal waves (solid, which reads better this small), no wider than the YouTube icon. */
-.entries .ch-web { width: 1.05em; height: 1.05em; background: var(--muted); -webkit-mask: url(images/brand/waves-white.png) center / contain no-repeat; mask: url(images/brand/waves-white.png) center / contain no-repeat; }
+/* Blog-only entries: the Red Seal waves turned diagonal and thickened to fill the same square as the other icons. */
+.entries .ch-web { width: 1.05em; height: 1.05em; background: var(--muted); -webkit-mask: url(images/brand/waves-icon.png) center / contain no-repeat; mask: url(images/brand/waves-icon.png) center / contain no-repeat; }
