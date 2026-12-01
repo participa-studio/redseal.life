@@ -54,7 +54,7 @@ a:focus-visible { outline: 2px solid var(--hull); outline-offset: 3px; }
 .mast .name a { color: var(--hull); text-decoration: none; }
 .mast .name span { color: var(--hull); }
 .mast .lede { margin: 0; max-width: 34rem; color: var(--muted); }
-.mast .lede-note { margin: -.4rem 0 0; max-width: 34rem; color: var(--muted); font-size: .9rem; }
+.mast .lede-note { margin: -.4rem 0 0; max-width: 34rem; color: var(--muted); font: 300 .95rem/1.5 var(--display); letter-spacing: .005em; }
 .nav { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; font: 500 .8rem/1.4 var(--mono); text-transform: uppercase; letter-spacing: .06em; }
 .nav a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--rule); }
 .nav a:hover { border-color: var(--hull); }
