@@ -157,7 +157,8 @@ h2.label {
 /* Keeper: photo beside a short text, stacked on phones. */
 .keeper { display: grid; grid-template-columns: 9rem 1fr; gap: 1.25rem; align-items: start; }
 .keeper > * { min-width: 0; }
-.keeper-photo { margin: 0; }
+/* Photo top lines up with the top of the first line of text (the extra line spacing sits above the letters). */
+.keeper-photo { margin: .47em 0 0; }
 .keeper-photo img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover; }
 .keeper-text { display: grid; gap: 1.1rem; }
 .keeper-text p { margin: 0; font-weight: 300; line-height: 1.85; }
