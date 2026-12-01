@@ -163,6 +163,8 @@ body:not(.home) .band { position: relative; z-index: 1; }
 .home .wordmark { height: calc(4.2 * var(--u)); }
 .home .brand a { gap: calc(.6 * var(--u)); }
 .home .wrap { padding-top: 4.5rem; }
+/* Phones: the intro line starts in line with the text inside the box below it. */
+@media (max-width: 39.99rem) { .home .mast .lede { padding-inline: calc(.9rem + 1px); } }
 @media (min-width: 40rem) { .home .mast .lede { margin: -3.25rem 0 1.75rem calc(12.5rem + .6rem); max-width: 17em; } }
 
 /* Keeper: photo beside a short text, stacked on phones. */
