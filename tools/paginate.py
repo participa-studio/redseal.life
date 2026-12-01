@@ -36,13 +36,27 @@ pages = [entries[i:i + PER_PAGE] for i in range(0, len(entries), PER_PAGE)]
 total = len(pages)
 
 
+IG_ICON = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" class="dot"/></svg>'
+YT_ICON = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9.2v5.6l4.8-2.8z"/></svg>'
+
+
+def channels(e):
+    """Small icons in front of the LOG number for entries also posted on Instagram or YouTube."""
+    out = ''
+    if e.get('ig'):
+        out += f'<a class="ch" href="{e["ig"]}" aria-label="Also on Instagram" title="Also on Instagram">{IG_ICON}</a>'
+    if e.get('yt'):
+        out += f'<a class="ch" href="{e["yt"]}" aria-label="Also on YouTube" title="Also on YouTube">{YT_ICON}</a>'
+    return out
+
+
 def items(chunk, prefix):
     out = []
     for e in chunk:
         out.append(f'''      <li>
         <a href="{prefix}{e['href']}" tabindex="-1" aria-hidden="true"><img class="thumb" src="{prefix}{e['thumb']}" alt="" loading="lazy"></a>
         <div class="meta">
-          <time datetime="{e['datetime']}">{html.escape(e['time'])}</time>
+          <span class="logline">{channels(e)}<time datetime="{e['datetime']}">{html.escape(e['time'])}</time></span>
           <a href="{prefix}{e['href']}">{html.escape(e['title'])}</a>
           <p>{html.escape(e['desc'])}</p>
         </div>

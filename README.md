@@ -25,4 +25,4 @@ Keywords per entry live in the `EXTRA` table at the top of the script.
 
 The front page holds every entry; `logpages.js` shows 10 at a time inside the Log section,
 with Newer / Older buttons. The list lives in `tools/entries.json`, newest first. To add a post,
-put its record at the top of that file, then run `python3 tools/paginate.py` and `python3 tools/seo.py`.
+put its record at the top of that file (add "ig" or "yt" with the post link if it is also on Instagram or YouTube), then run `python3 tools/paginate.py` and `python3 tools/seo.py`.

@@ -225,3 +225,10 @@ body:not(.home) .band { position: relative; z-index: 1; }
 /* Pages without a cover photo: room above the band so the shield shows in full. */
 body > .band:first-child { margin-top: 1.25rem; }
 @media (min-width: 40rem) { body > .band:first-child { margin-top: 1.6rem; } }
+
+/* Log list: small Instagram / YouTube icons in front of the LOG number when the entry is also posted there. */
+.entries .logline { display: flex; align-items: center; gap: .45rem; }
+.entries .ch { display: inline-flex; color: var(--muted); text-decoration: none; }
+.entries .ch:hover { color: var(--hull); }
+.entries .ch .ico { width: 1.05em; height: 1.05em; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; }
+.entries .ch .ico .dot { fill: currentColor; stroke: none; }
