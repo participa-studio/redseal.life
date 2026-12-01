@@ -78,11 +78,11 @@ h2.label {
 }
 
 /* Particulars: a ship's register table */
-/* The boat: drawing on the left, particulars on the right; stacked on phones. */
-.boat { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 1.75rem; align-items: start; }
-.boat-plan { margin: 0; }
+/* The boat: particulars on the left, drawing on the right; on phones the drawing comes first. */
+.boat { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 1.75rem; align-items: start; }
+.boat-plan { margin: 0; order: 2; }
 .boat-plan img { display: block; width: 100%; height: auto; }
-@media (max-width: 40rem) { .boat { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 40rem) { .boat { grid-template-columns: minmax(0, 1fr); } .boat-plan { order: 0; } }
 .particulars { width: 100%; border-collapse: collapse; font: 400 .9rem/1.5 var(--mono); font-variant-numeric: tabular-nums; }
 .particulars th { text-align: left; font-weight: 400; color: var(--muted); padding: .35rem 1rem .35rem 0; width: 9rem; vertical-align: top; }
 .particulars td { padding: .35rem 0; }
