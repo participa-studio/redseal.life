@@ -244,3 +244,11 @@ a.ch:hover { color: var(--hull); }
 .lede-note .key .ico .dot { fill: currentColor; stroke: none; }
 .lede-note .key .ico-web { display: inline-block; background: currentColor; -webkit-mask: url(images/brand/waves-icon.png) center / contain no-repeat; mask: url(images/brand/waves-icon.png) center / contain no-repeat; }
 @media (max-width: 30rem) { .lede-note .key { flex-direction: column; align-items: flex-start; } .lede-note .key > span + span::before { content: none; } }
+/* Icons inside the note sentence. */
+.lede-note p .ico { display: inline-block; width: 1.05em; height: 1.05em; vertical-align: -.17em; margin-right: .3em; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; }
+.lede-note p .ico .dot { fill: currentColor; stroke: none; }
+.lede-note p .ico-web { background: currentColor; -webkit-mask: url(images/brand/waves-icon.png) center / contain no-repeat; mask: url(images/brand/waves-icon.png) center / contain no-repeat; margin: 0 .1em; }
+.lede-note .icon-link { color: var(--note-link, var(--ink)); text-decoration: none; }
+.lede-note .icon-link .ico { margin: 0 .1em; }
+.lede-note .icon-link:hover { color: var(--hull); }
+.nowrap { white-space: nowrap; }
