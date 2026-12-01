@@ -15,12 +15,12 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --paper: #101416; --ink: #e9eded; --muted: #9aa6aa; --rule: #2a3236;
-    --hull: #e0646b; --field: #1a2024; color-scheme: dark;
+    --hull: #e0646b; --field: #1a2024; color-scheme: dark; --note-link: #ffffff;
   }
 }
 :root[data-theme="dark"] {
   --paper: #101416; --ink: #e9eded; --muted: #9aa6aa; --rule: #2a3236;
-  --hull: #e0646b; --field: #1a2024; color-scheme: dark;
+  --hull: #e0646b; --field: #1a2024; color-scheme: dark; --note-link: #ffffff;
 }
 
 * { box-sizing: border-box; }
@@ -55,7 +55,7 @@ a:focus-visible { outline: 2px solid var(--hull); outline-offset: 3px; }
 .mast .name span { color: var(--hull); }
 .mast .lede { margin: 0; max-width: 34rem; color: var(--muted); }
 .mast .lede-note { margin: 0; max-width: 34rem; border: 1px dashed var(--rule); padding: .75rem .9rem; color: var(--muted); font: 400 .875rem/1.6 var(--mono); }
-.mast .lede-note a { color: inherit; text-decoration-color: var(--rule); text-decoration-thickness: 1px; text-underline-offset: .2em; }
+.mast .lede-note a { color: var(--note-link, var(--ink)); text-decoration-color: var(--rule); text-decoration-thickness: 1px; text-underline-offset: .2em; }
 .mast .lede-note a:hover { text-decoration-color: currentColor; }
 .nav { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; font: 500 .8rem/1.4 var(--mono); text-transform: uppercase; letter-spacing: .06em; }
 .nav a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--rule); }
