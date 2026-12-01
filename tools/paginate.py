@@ -51,7 +51,7 @@ def channels(e):
     if e.get('yt'):
         out += f'<a class="ch" href="{e["yt"]}" aria-label="Also on YouTube" title="Also on YouTube">{YT_ICON}</a>'
     if not out:
-        out = f'<span class="ch" role="img" aria-label="Only on this site" title="Only on this site">{WEB_ICON}</span>'
+        out = '<span class="ch ch-web" role="img" aria-label="Only on this site" title="Only on this site"></span>'
     return out
 
 
