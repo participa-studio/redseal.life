@@ -40,6 +40,9 @@ IG_ICON = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y
 YT_ICON = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9.2v5.6l4.8-2.8z"/></svg>'
 
 
+WEB_ICON = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/></svg>'
+
+
 def channels(e):
     """Small icons in front of the LOG number for entries also posted on Instagram or YouTube."""
     out = ''
@@ -48,7 +51,7 @@ def channels(e):
     if e.get('yt'):
         out += f'<a class="ch" href="{e["yt"]}" aria-label="Also on YouTube" title="Also on YouTube">{YT_ICON}</a>'
     if not out:
-        out = '<span class="ch ch-web" role="img" aria-label="Only on this site" title="Only on this site"></span>'
+        out = f'<span class="ch" role="img" aria-label="Only on this site" title="Only on this site">{WEB_ICON}</span>'
     return out
 
 
