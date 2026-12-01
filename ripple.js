@@ -39,7 +39,7 @@
       var age = (t - p.born) / p.life;
       if (age >= 1) return false;
       for (var k = 0; k < 3; k++) {
-        var r = age * reach - k * 14;
+        var r = age * reach * (p.scale || 1) - k * 14;
         if (r <= 0) continue;
         ctx.globalAlpha = peak * (1 - age) * (1 - k * 0.28);
         ctx.beginPath();
@@ -51,6 +51,21 @@
     ctx.globalAlpha = 1;
     requestAnimationFrame(frame);
   }
+
+  // Visitors can stir the water too. The canvas never catches clicks (pointer-events: none),
+  // and these listeners only watch, so links and buttons work exactly as before.
+  var lastMove = 0, lx = -999, ly = -999;
+  window.addEventListener('pointerdown', function (e) {
+    drops.push({ x: e.clientX, y: e.clientY, born: performance.now(), life: 4200, scale: 0.8 });
+  }, { passive: true });
+  window.addEventListener('pointermove', function (e) {
+    if (e.pointerType === 'touch') return; // a finger scrolling should not leave a trail
+    var t = performance.now();
+    var dx = e.clientX - lx, dy = e.clientY - ly;
+    if (t - lastMove < 260 || dx * dx + dy * dy < 3600) return;
+    lastMove = t; lx = e.clientX; ly = e.clientY;
+    drops.push({ x: e.clientX, y: e.clientY, born: t, life: 2600, scale: 0.35 });
+  }, { passive: true });
 
   size();
   window.addEventListener('resize', size);
