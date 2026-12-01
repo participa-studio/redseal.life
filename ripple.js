@@ -1,43 +1,49 @@
-// Thin white ripples spreading slowly across the cover photo, like drops on still water.
-// Skipped for visitors who ask their system for reduced motion.
+// Thin ripples spreading slowly across the whole window, like drops on still water.
+// White in dark mode, a soft grey in light mode. Skipped for visitors who ask for reduced motion.
 (function () {
-  var cover = document.querySelector('.cover');
-  if (!cover || !window.matchMedia || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (!window.matchMedia || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
   var canvas = document.createElement('canvas');
   canvas.className = 'ripples';
   canvas.setAttribute('aria-hidden', 'true');
-  cover.appendChild(canvas);
+  document.body.appendChild(canvas);
   var ctx = canvas.getContext('2d');
   var dpr = Math.min(window.devicePixelRatio || 1, 2);
-  var w = 0, h = 0, drops = [], last = 0, next = 0;
+  var dark = window.matchMedia('(prefers-color-scheme: dark)');
+  var w = 0, h = 0, drops = [], next = 0;
 
   function size() {
-    w = cover.clientWidth; h = cover.clientHeight;
+    w = window.innerWidth; h = window.innerHeight;
     canvas.width = w * dpr; canvas.height = h * dpr;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   }
 
-  function drop(t) {
-    drops.push({ x: Math.random() * w, y: h * (0.25 + Math.random() * 0.7), born: t, life: 5200 + Math.random() * 2000 });
+  function isDark() {
+    var t = document.documentElement.getAttribute('data-theme');
+    return t ? t === 'dark' : dark.matches;
   }
 
   function frame(t) {
-    if (!last) { last = t; next = t + 400; }
-    if (t > next) { drop(t); next = t + 1600 + Math.random() * 2400; }
+    if (!next) next = t + 400;
+    if (t > next) {
+      drops.push({ x: Math.random() * w, y: Math.random() * h, born: t, life: 5200 + Math.random() * 2000 });
+      next = t + 1400 + Math.random() * 2200;
+    }
     ctx.clearRect(0, 0, w, h);
-    ctx.strokeStyle = '#fff';
+    var d = isDark();
+    ctx.strokeStyle = d ? '#ffffff' : '#7d8a8e';
     ctx.lineWidth = 1;
-    drops = drops.filter(function (d) {
-      var age = (t - d.born) / d.life;
+    var peak = d ? 0.4 : 0.3;
+    var reach = Math.min(Math.max(w, h) * 0.3, 320);
+    drops = drops.filter(function (p) {
+      var age = (t - p.born) / p.life;
       if (age >= 1) return false;
-      var reach = Math.min(w, h) * 0.45;
       for (var k = 0; k < 3; k++) {
         var r = age * reach - k * 14;
         if (r <= 0) continue;
-        ctx.globalAlpha = 0.55 * (1 - age) * (1 - k * 0.28);
+        ctx.globalAlpha = peak * (1 - age) * (1 - k * 0.28);
         ctx.beginPath();
-        ctx.arc(d.x, d.y, r, 0, Math.PI * 2);
+        ctx.arc(p.x, p.y, r, 0, Math.PI * 2);
         ctx.stroke();
       }
       return true;
