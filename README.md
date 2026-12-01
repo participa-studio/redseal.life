@@ -20,3 +20,9 @@ Text is licensed under CC BY 4.0 unless stated otherwise. See `LICENSE.txt`. Pho
 After adding or changing an entry, run `python3 tools/seo.py`. It rewrites each page's
 description, keywords, Open Graph and structured data, and rebuilds `sitemap.xml` and `feed.xml`.
 Keywords per entry live in the `EXTRA` table at the top of the script.
+
+## Log pages
+
+The front page lists the newest 10 entries; older ones are on /page/2/, /page/3/…
+The list lives in `tools/entries.json`, newest first. To add a post, put its record at the top
+of that file, then run `python3 tools/paginate.py` and `python3 tools/seo.py`.
