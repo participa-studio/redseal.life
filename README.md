@@ -23,6 +23,6 @@ Keywords per entry live in the `EXTRA` table at the top of the script.
 
 ## Log pages
 
-The front page lists the newest 10 entries; older ones are on /page/2/, /page/3/…
-The list lives in `tools/entries.json`, newest first. To add a post, put its record at the top
-of that file, then run `python3 tools/paginate.py` and `python3 tools/seo.py`.
+The front page holds every entry; `logpages.js` shows 10 at a time inside the Log section,
+with Newer / Older buttons. The list lives in `tools/entries.json`, newest first. To add a post,
+put its record at the top of that file, then run `python3 tools/paginate.py` and `python3 tools/seo.py`.

@@ -1,7 +1,7 @@
-"""Split the log list into pages of 10, newest first.
+"""Write the log list on the front page from tools/entries.json (newest first).
 
-The list of entries lives in tools/entries.json (one record per post, newest first).
-The front page shows the first 10; older entries go to /page/2/, /page/3/ and so on.
+Every entry is in the page; logpages.js shows 10 at a time inside the Log section,
+with Newer / Older buttons. Without JavaScript the full list shows.
 
 Usage: python3 tools/paginate.py
 To add a post: add its record at the top of tools/entries.json, then run this script and tools/seo.py.
@@ -68,45 +68,12 @@ def pager(n, prefix):
 
 
 # Front page: the newest 10.
-index = OL_RE.sub(lambda m: m.group(1) + items(pages[0], '') + m.group(3) + pager(1, ''), index, count=1)
+index = OL_RE.sub(lambda m: m.group(1) + items(entries, '') + m.group(3) + '    <nav class="pager" aria-label="Log pages" hidden></nav>\n', index, count=1)
 open('index.html', 'w').write(index)
 
-# Older pages, built on the frame of a post page (head, cover-less band, footer).
-frame = open('_template/post.html').read()
-head = frame[:frame.index('</head>')]
-head = re.sub(r'<title>.*?</title>', '<title>{title}</title>', head)
-head = re.sub(r'\n<link rel="canonical"[^\n]*', '', head)
-head = re.sub(r'\n<meta name="description"[^\n]*', '', head)
-band = re.search(r'(?s)<div class="band">.*?</div>\n</div>\n', frame).group(0)
-tail_scripts = ''.join(re.findall(r'<script src="[^"]*ripple\.js"[^>]*></script>\n', frame))
-
-for old in os.listdir('page') if os.path.isdir('page') else []:
-    if old.isdigit() and int(old) > total:
-        for f in os.listdir(os.path.join('page', old)):
-            os.remove(os.path.join('page', old, f))
-        os.rmdir(os.path.join('page', old))
-
-for n in range(2, total + 1):
-    prefix = '../../'
-    title = f'Log, page {n} · Red Seal'
-    out = head.replace('{title}', title) + f'<link rel="canonical" href="https://redseal.life/page/{n}/">\n<meta name="robots" content="noindex, follow">\n</head>\n<body>\n'
-    out += band + f'''<main class="wrap">
-
-  <section id="log" aria-labelledby="log-h">
-    <h2 class="label" id="log-h">Log · page {n} of {total}</h2>
-    <ol class="entries">
-{items(pages[n - 1], prefix)}    </ol>
-{pager(n, prefix)}  </section>
-
-  <footer class="foot">
-    <span>Text licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</span>
-  </footer>
-
-</main>
-{tail_scripts}</body>
-</html>
-'''
-    os.makedirs(f'page/{n}', exist_ok=True)
-    open(f'page/{n}/index.html', 'w').write(out)
+# Older separate pages are no longer used: the log pages itself on the front page (logpages.js).
+import shutil
+if os.path.isdir('page'):
+    shutil.rmtree('page')
 
 print(f'{len(entries)} entries, {total} pages')
