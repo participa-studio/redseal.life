@@ -47,6 +47,8 @@ def channels(e):
         out += f'<a class="ch" href="{e["ig"]}" aria-label="Also on Instagram" title="Also on Instagram">{IG_ICON}</a>'
     if e.get('yt'):
         out += f'<a class="ch" href="{e["yt"]}" aria-label="Also on YouTube" title="Also on YouTube">{YT_ICON}</a>'
+    if not out:
+        out = '<span class="ch ch-web" role="img" aria-label="Only on this site" title="Only on this site"></span>'
     return out
 
 
