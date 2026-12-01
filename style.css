@@ -129,6 +129,8 @@ h2.label {
 
 /* Band: a brand-red strip across the full width under the cover, holding the brand. */
 .band { background: #7e151a; height: 3.2rem; }
+/* Inner pages: the band sits above the cover so the shield shows as a full circle. */
+body:not(.home) .band { position: relative; z-index: 1; }
 .band-inner {
   max-width: var(--wrap); height: 100%; margin: 0 auto;
   padding-left: max(16px, env(safe-area-inset-left, 0px));
