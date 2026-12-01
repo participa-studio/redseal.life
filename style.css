@@ -154,8 +154,8 @@ h2.label {
 .keeper > * { min-width: 0; }
 .keeper-photo { margin: 0; }
 .keeper-photo img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 50%; }
-.keeper-text { display: grid; gap: .75rem; }
-.keeper-text p { margin: 0; }
+.keeper-text { display: grid; gap: 1.1rem; }
+.keeper-text p { margin: 0; font-weight: 300; line-height: 1.85; }
 @media (max-width: 30rem) { .keeper { grid-template-columns: 5.5rem 1fr; gap: 1rem; } }
 
 /* Placeholders for photos not yet chosen. */
