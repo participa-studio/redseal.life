@@ -178,8 +178,8 @@ body:not(.home) .band { position: relative; z-index: 1; }
 .flourish-top { transform: scaleY(-1); margin-bottom: -.75rem; }
 .flourish-bottom { margin-top: -.75rem; }
 .keeper-text p { margin: 0; font-weight: 300; line-height: 1.85; }
-/* Computers: the waves sit 10px closer to the pill than the text. */
-@media (min-width: 30.01rem) { .keeper-text p { padding-left: 10px; } }
+/* The text sits 10px further in than the waves. */
+.keeper-text p { padding-left: 10px; }
 @media (max-width: 30rem) { .keeper { grid-template-columns: 6.5rem 1fr; gap: 1rem; } .keeper-text { margin-top: calc(3.25rem - .47em - 1.112rem - .25rem); } .flourish { width: 3.45rem; } .flourish-top { margin-bottom: -.85rem; } }
 
 /* Placeholders for photos not yet chosen. */
