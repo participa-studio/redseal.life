@@ -172,13 +172,13 @@ body:not(.home) .band { position: relative; z-index: 1; }
 .keeper-photo { margin: 0; }
 .keeper-photo img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 50% / 33.333%; }
 /* The first line of text starts where the pill's top curve ends (half the photo width down); the space above is left open. */
-.keeper-text { display: grid; gap: 1.1rem; margin-top: calc(4.5rem - .47em - 2.08rem - 1.1rem); }
+.keeper-text { display: grid; gap: 1.1rem; margin-top: calc(4.5rem - .47em - 1.248rem - 1.1rem); }
 /* The two waves from the Red Seal mark frame the Crew text: as in the mark below, flipped above. */
-.flourish { display: block; width: 7rem; aspect-ratio: 323 / 96; background: var(--muted); -webkit-mask: url(images/brand/waves-white.png) center / contain no-repeat; mask: url(images/brand/waves-white.png) center / contain no-repeat; }
+.flourish { display: block; width: 4.2rem; aspect-ratio: 323 / 96; background: var(--muted); -webkit-mask: url(images/brand/waves-white.png) center / contain no-repeat; mask: url(images/brand/waves-white.png) center / contain no-repeat; }
 .flourish-top { transform: scaleY(-1); }
 .flourish-bottom { margin-top: .4rem; }
 .keeper-text p { margin: 0; font-weight: 300; line-height: 1.85; }
-@media (max-width: 30rem) { .keeper { grid-template-columns: 6.5rem 1fr; gap: 1rem; } .keeper-text { margin-top: calc(3.25rem - .47em - 1.49rem - .6rem); } .flourish { width: 5rem; } .flourish-top { margin-bottom: -.5rem; } }
+@media (max-width: 30rem) { .keeper { grid-template-columns: 6.5rem 1fr; gap: 1rem; } .keeper-text { margin-top: calc(3.25rem - .47em - .892rem - .6rem); } .flourish { width: 3rem; } .flourish-top { margin-bottom: -.5rem; } }
 
 /* Placeholders for photos not yet chosen. */
 .ph { display: grid; place-items: center; width: 100%; aspect-ratio: 3 / 2; background: var(--field); border: 1px dashed var(--rule); color: var(--muted); font: 400 .75rem/1.3 var(--mono); text-align: center; padding: 1rem; }
