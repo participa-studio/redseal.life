@@ -166,7 +166,7 @@ body:not(.home) .band { position: relative; z-index: 1; }
 @media (min-width: 40rem) { .home .mast .lede { margin: -3.25rem 0 1.75rem calc(12.5rem + .6rem); } }
 
 /* Keeper: photo beside a short text, stacked on phones. */
-.keeper { display: grid; grid-template-columns: 9rem 1fr; gap: 1.25rem; align-items: start; }
+.keeper { display: grid; grid-template-columns: 9rem 1fr; gap: calc(1.25rem - 10px); align-items: start; }
 .keeper > * { min-width: 0; }
 /* Photo top lines up with the top of the first line of text (the extra line spacing sits above the letters). */
 .keeper-photo { margin: 0; }
