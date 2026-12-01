@@ -160,11 +160,12 @@ body:not(.home) .band { position: relative; z-index: 1; }
 .keeper { display: grid; grid-template-columns: 9rem 1fr; gap: 1.25rem; align-items: start; }
 .keeper > * { min-width: 0; }
 /* Photo top lines up with the top of the first line of text (the extra line spacing sits above the letters). */
-.keeper-photo { margin: .47em 0 0; }
+.keeper-photo { margin: 0; }
 .keeper-photo img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 50% / 33.333%; }
-.keeper-text { display: grid; gap: 1.1rem; }
+/* The first line of text starts where the pill's top curve ends (half the photo width down); the space above is left open. */
+.keeper-text { display: grid; gap: 1.1rem; margin-top: calc(4.5rem - .47em); }
 .keeper-text p { margin: 0; font-weight: 300; line-height: 1.85; }
-@media (max-width: 30rem) { .keeper { grid-template-columns: 6.5rem 1fr; gap: 1rem; } }
+@media (max-width: 30rem) { .keeper { grid-template-columns: 6.5rem 1fr; gap: 1rem; } .keeper-text { margin-top: calc(3.25rem - .47em); } }
 
 /* Placeholders for photos not yet chosen. */
 .ph { display: grid; place-items: center; width: 100%; aspect-ratio: 3 / 2; background: var(--field); border: 1px dashed var(--rule); color: var(--muted); font: 400 .75rem/1.3 var(--mono); text-align: center; padding: 1rem; }
