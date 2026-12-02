@@ -6,7 +6,7 @@
 title: Red Seal
 url: https://redseal.life
 lang: en-GB
-css_version: 110            # raise after every change to style.css
+css_version: 111            # raise after every change to style.css
 
 exclude:
   - README.md

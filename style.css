@@ -303,10 +303,12 @@ a.ch:hover { color: var(--hull); }
 .pager .pages { display: inline-flex; align-items: center; gap: .9rem; color: var(--muted); }
 .pager .pages button { line-height: 1; }
 .pager .pages button { padding: .5rem .25rem; margin: -.5rem 0; letter-spacing: .02em; font-size: inherit; }
-.pager-sub .arrows { letter-spacing: .02em; margin-left: .2rem; }
-.more .arrows { letter-spacing: .02em; margin-left: .2rem; }
+.pager-sub .arrows { letter-spacing: .02em; margin-left: .5rem; }
+.more .arrows { letter-spacing: .02em; margin-left: .5rem; }
 .prose .thanks p { margin: 0; font: inherit; color: inherit; }
-.nav-foot .arrows { letter-spacing: .02em; margin-right: .2rem; }
+.nav-foot .arrows { letter-spacing: .02em; margin-right: .5rem; }
+/* Arrows beside a label are not underlined; only the words are. */
+.pager-sub .arrows, .more .arrows, .nav-foot .arrows { display: inline-block; text-decoration: none; }
 .pager .pages button:disabled { color: var(--muted); opacity: .35; cursor: default; text-decoration: none; }
 
 
