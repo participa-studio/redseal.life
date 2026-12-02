@@ -69,7 +69,7 @@ a:focus-visible { outline: 2px solid var(--hull); outline-offset: 3px; }
 /* Section labels */
 h2.label {
   margin: 0 0 1rem;
-  font: 600 .75rem/1.2 var(--mono);
+  font: 600 .88rem/1.4 var(--mono);
   text-transform: uppercase;
   letter-spacing: .12em;
   color: var(--muted);
