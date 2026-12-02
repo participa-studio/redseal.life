@@ -304,3 +304,7 @@ a.ch:hover { color: var(--hull); }
 .prose .thanks p { margin: 0; font: inherit; color: inherit; }
 .nav-foot .arrows { letter-spacing: .02em; margin-right: .2rem; }
 .pager .pages button:disabled { color: var(--muted); opacity: .35; cursor: default; text-decoration: none; }
+
+/* Galley trial: body text set like the Crew text on the home page. */
+.galley-page .prose { gap: 1.1rem; }
+.galley-page .prose p { font: italic 400 1.375rem/1.6 "Cormorant Garamond", "Cormorant", Garamond, Georgia, serif; }
