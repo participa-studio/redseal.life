@@ -308,3 +308,4 @@ a.ch:hover { color: var(--hull); }
 
 /* Trial on LOG.019: facts values in grey (metadata, not links). */
 .facts-grey .logfields dd { color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+.facts-grey .logfields dt { font-size: .625rem; letter-spacing: .12em; }
