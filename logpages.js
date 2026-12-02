@@ -29,11 +29,11 @@
     nav.textContent = '';
     var group = document.createElement('span');
     group.className = 'pages';
-    if (n > 1) group.appendChild(button('←', 'Newer entries', n - 1));
+    if (n > 1) group.appendChild(button('←←←', 'Newer entries', n - 1));
     var here = document.createElement('span');
     here.textContent = 'Page ' + n + ' of ' + total;
     group.appendChild(here);
-    if (n < total) group.appendChild(button('→', 'Older entries', n + 1));
+    if (n < total) group.appendChild(button('→→→', 'Older entries', n + 1));
     nav.appendChild(group);
     var all = document.createElement('a');
     all.href = 'log/';
