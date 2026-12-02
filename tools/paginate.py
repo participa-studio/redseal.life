@@ -10,7 +10,7 @@ import html, json, os, re
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 os.chdir(ROOT)
-PER_PAGE = 10
+PER_PAGE = 5
 DATA = 'tools/entries.json'
 
 index = open('index.html').read()

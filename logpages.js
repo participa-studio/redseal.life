@@ -1,7 +1,7 @@
-// Shows the log 10 entries at a time inside the Log section of the front page.
+// Shows the log 5 entries at a time inside the Log section of the front page.
 // Without JavaScript every entry stays visible.
 (function () {
-  var PER = 10;
+  var PER = 5;
   var list = document.querySelector('#log .entries');
   var nav = document.querySelector('#log .pager');
   if (!list || !nav) return;
