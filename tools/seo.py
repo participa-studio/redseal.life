@@ -30,7 +30,7 @@ ALT = {
 '2026-04-27-passage-clinometer-poster':'The clinometer on Red Seal’s bulkhead during the passage towards Harlingen',
 }
 
-BASE = ['Red Seal','redseal.life','Van de Stadt','Van de Stadt Seal 36','Seal 36','Zeehond 36','Van de Stadt Zeehond','E.G. van de Stadt','Design 260','steel boat','steel sailing boat','steel sailboat','steel yacht','steel hull','cutter','sailing blog','boat blog','sailing lifestyle','life aboard','liveaboard','boat refit','ship’s log','sailing in the Netherlands','Dutch sailing','Monnickendam','Markermeer']
+BASE = ['Red Seal','Red Seal Sailing','Red Seal Life','redseal.life','Van de Stadt','Van de Stadt Seal 36','Seal 36','Zeehond 36','Van de Stadt Zeehond','E.G. van de Stadt','Design 260','steel boat','steel sailing boat','steel sailboat','steel yacht','steel hull','cutter','sailing blog','boat blog','sailing lifestyle','life aboard','liveaboard','boat refit','ship’s log','sailing in the Netherlands','Dutch sailing','Monnickendam','Markermeer']
 
 EXTRA = {
 '2026-02-13-i-flew-north-to-meet-her':['buying a sailing boat','second-hand yacht','boat viewing','Flensburg','Germany','Seal 36 for sale'],
@@ -106,7 +106,7 @@ def headblock(d):
     return '<!-- seo -->\n'+'\n'.join(m)+'\n<!-- /seo -->\n'
 
 PERSON={"@type":"Person","@id":SITE+"/#bernardo","name":"Bernardo van de Schepop","url":SITE+"/#crew","sameAs":["https://www.instagram.com/be.come.ocean/"]}
-BOAT={"@type":"Thing","@id":SITE+"/#boat","name":"Red Seal","alternateName":["SEAL","Red Seal sailing boat"],"description":"A 1997 Van de Stadt Zeehond (Seal) 36, Design 260, steel cutter, hull No. 256 of 286, built in Kampen, the Netherlands.","url":SITE+"/#boat"}
+BOAT={"@type":"Thing","@id":SITE+"/#boat","name":"Red Seal","alternateName":["SEAL","Red Seal Sailing","Red Seal sailing boat"],"description":"A 1997 Van de Stadt Zeehond (Seal) 36, Design 260, steel cutter, hull No. 256 of 286, built in Kampen, the Netherlands.","url":SITE+"/#boat"}
 BLOG={"@type":"Blog","@id":SITE+"/#blog","name":"Red Seal","url":SITE+"/","inLanguage":"en-GB","author":{"@id":PERSON["@id"]},"about":{"@id":BOAT["@id"]},"sameAs":["https://www.instagram.com/redseal.life/"]}
 
 posts=[]
@@ -146,7 +146,7 @@ t=re.sub(r'<meta name="description" content="[^"]*">','<meta name="description" 
 posts.sort(key=lambda p:p['date'],reverse=True)
 blog=dict(BLOG); blog["description"]=desc
 blog["blogPost"]=[{"@type":"BlogPosting","headline":p['title'],"url":p['url'],"datePublished":p['date']} for p in posts]
-ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":SITE+"/#website","name":"Red Seal","alternateName":"redseal.life","url":SITE+"/","inLanguage":"en-GB","publisher":{"@id":PERSON["@id"]}},blog,PERSON,BOAT]}
+ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":SITE+"/#website","name":"Red Seal","alternateName":["redseal.life","Red Seal Sailing","Red Seal Life"],"url":SITE+"/","inLanguage":"en-GB","publisher":{"@id":PERSON["@id"]}},blog,PERSON,BOAT]}
 kw=BASE+['Kadaster','cadastre','Dutch boat registration','winterising','delivery passage','Kiel Canal','North Sea','Kampen','amateur boat building','sailing to Brazil','Ubatuba','Paraty','Ilhabela','Norway','Spitsbergen','urucum','solo sailing','learning to sail','Bernardo van de Schepop']
 d=dict(kw=kw,type='website',title='Red Seal · A Van de Stadt Seal 36 steel sailing boat and her log',desc=desc,url=SITE+'/',img='images/red-seal-first-visit-full.jpg',isz=img_size('images/red-seal-first-visit-full.jpg'),ialt='Red Seal, a white steel Van de Stadt Seal 36, moored in the snow with her mast up',ld=ld)
 t=t.replace('<link rel="preconnect" href="https://fonts.googleapis.com">',headblock(d)+'<link rel="preconnect" href="https://fonts.googleapis.com">',1)
