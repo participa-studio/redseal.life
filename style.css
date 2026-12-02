@@ -72,7 +72,7 @@ h2.label {
   align-items: baseline;
   gap: .55rem;
   margin: 0 0 1rem;
-  font: 600 1.3rem/1.3 var(--mono);
+  font: 600 1.175rem/1.3 var(--mono);
   text-transform: uppercase;
   letter-spacing: .1em;
   color: var(--muted);
@@ -84,7 +84,7 @@ h2.label::before {
   content: "";
   flex: none;
   align-self: baseline;
-  height: 1.08rem; /* the waves keep their size; the title type is set to sit under them */
+  height: .975rem; /* the waves keep their size; the title type is set to sit under them */
   aspect-ratio: 216 / 134;
   background: currentColor;
   -webkit-mask: url(images/brand/waves-title.png) center bottom / contain no-repeat;
