@@ -157,6 +157,7 @@ today=datetime.date.today().isoformat()
 boat_u=[f'  <url>\n    <loc>{SITE}/boat/</loc>\n    <lastmod>{today}</lastmod>\n    <image:image><image:loc>{SITE}/images/seal36-design-260.jpg</image:loc></image:image>\n  </url>']
 u=[f'  <url>\n    <loc>{SITE}/</loc>\n    <lastmod>{today}</lastmod>\n    <image:image><image:loc>{SITE}/images/red-seal-first-visit-full.jpg</image:loc></image:image>\n  </url>']
 u+=boat_u
+u+=[f'  <url>\n    <loc>{SITE}/log/</loc>\n    <lastmod>{today}</lastmod>\n  </url>']
 u+=[f'  <url>\n    <loc>{SITE}/galley/</loc>\n    <lastmod>{today}</lastmod>\n  </url>']
 for p in posts:
     ims=''.join(f'\n    <image:image><image:loc>{html.escape(i)}</image:loc></image:image>' for i in p['imgs'][:20])

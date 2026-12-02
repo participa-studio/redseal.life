@@ -30,6 +30,10 @@
     here.textContent = 'Page ' + n + ' of ' + total;
     nav.appendChild(here);
     if (n < total) nav.appendChild(button('Older →', n + 1));
+    var all = document.createElement('a');
+    all.href = 'log/';
+    all.textContent = 'List all';
+    nav.appendChild(all);
     nav.hidden = false;
   }
 

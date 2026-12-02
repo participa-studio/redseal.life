@@ -11,6 +11,10 @@
     <image:image><image:loc>https://redseal.life/images/seal36-design-260.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://redseal.life/log/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://redseal.life/galley/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>

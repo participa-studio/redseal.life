@@ -95,4 +95,30 @@ import shutil
 if os.path.isdir('page'):
     shutil.rmtree('page')
 
+
+# All entries on one page: log/index.html, built on the Galley page frame.
+frame = open('galley/index.html').read()
+head = frame[:frame.index('<header class="cover">')]
+head = re.sub(r'<title>.*?</title>', '<title>All log entries · Red Seal</title>', head)
+head = head.replace('https://redseal.life/galley/', 'https://redseal.life/log/')
+head = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="Every entry in the log of Red Seal, a 1997 Van de Stadt Zeehond (Seal) 36 steel cutter, newest first.">', head)
+band = frame[frame.index('<div class="band">'):frame.index('<main class="wrap">')]
+tail = frame[frame.index('  <nav class="nav nav-foot"'):]
+body = f'''<main class="wrap">
+
+  <article class="prose">
+    <div class="entry-head">
+      <h1>The log</h1>
+      <p class="standfirst">All {len(entries)} entries, newest first</p>
+    </div>
+  </article>
+
+  <section class="log-all">
+    <ol class="entries" reversed>
+{items(entries, '../')}    </ol>
+  </section>
+
+'''
+open('log/index.html', 'w').write(head + '<body>\n' + band + body + tail)
+
 print(f'{len(entries)} entries, {total} pages')

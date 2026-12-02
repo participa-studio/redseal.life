@@ -275,3 +275,6 @@ a.ch:hover { color: var(--hull); }
 .prose .hip-head { margin-bottom: 0; }
 .prose .hip-head span { display: block; margin-top: .2rem; color: var(--muted); font: 400 .88rem/1.5 var(--mono); }
 .prose .hip-head + .hip { margin-top: .6rem; }
+.pager a { color: var(--note-link, var(--ink)); text-decoration-color: transparent; text-underline-offset: .35em; }
+.pager a:hover { text-decoration-color: var(--hull); }
+.log-all { margin-top: -1.5rem; }
