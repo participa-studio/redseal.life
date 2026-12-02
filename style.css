@@ -282,3 +282,5 @@ a.ch:hover { color: var(--hull); }
 .pager-sub a { text-decoration-color: transparent; text-underline-offset: .35em; }
 .pager-sub a:hover { text-decoration-color: var(--hull); }
 .pager:not([hidden]) + .pager-sub { border-top: 0; }
+.pager .pages { display: inline-flex; align-items: center; gap: .9rem; color: var(--muted); }
+.pager .pages button { font-size: 1.05rem; line-height: 1; }
