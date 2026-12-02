@@ -123,8 +123,8 @@ h2.label::before {
 .entry-head h1 { margin: 0; font: 700 clamp(1.9rem, 6vw, 2.75rem)/1.05 var(--display); letter-spacing: -.015em; text-wrap: balance; }
 .logfields { display: grid; grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr)); gap: 1px; background: var(--rule); border: 1px solid var(--rule); font: 400 .8rem/1.4 var(--mono); }
 .logfields div { background: var(--field); padding: .5rem .65rem; min-width: 0; }
-.logfields dt { color: var(--muted); text-transform: uppercase; letter-spacing: .08em; font-size: .68rem; }
-.logfields dd { margin: .15rem 0 0; font-size: .85rem; font-variant-numeric: tabular-nums; } /* same size as the LOG line in the list */
+.logfields dt { color: var(--muted); text-transform: uppercase; letter-spacing: .12em; font-size: .625rem; }
+.logfields dd { margin: .15rem 0 0; color: var(--muted); font-size: .85rem; text-transform: uppercase; letter-spacing: .04em; font-variant-numeric: tabular-nums; } /* grey capitals, the size of the LOG line in the list */
 .prose { display: grid; gap: 1.1rem; }
 .prose p { margin: 0; line-height: 2.07; } /* the line spacing of the Crew text, about 35 px per line */
 .prose ul, .prose ol { margin: 0; padding-left: 1.5rem; } /* no extra browser margins around lists */
@@ -309,6 +309,3 @@ a.ch:hover { color: var(--hull); }
 .pager .pages button:disabled { color: var(--muted); opacity: .35; cursor: default; text-decoration: none; }
 
 
-/* Trial on LOG.019: facts values in grey (metadata, not links). */
-.facts-grey .logfields dd { color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
-.facts-grey .logfields dt { font-size: .625rem; letter-spacing: .12em; }
