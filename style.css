@@ -125,7 +125,7 @@ h2.label::before {
 .logfields div { background: var(--field); padding: .5rem .65rem; min-width: 0; }
 .logfields dt { color: var(--muted); text-transform: uppercase; letter-spacing: .08em; font-size: .68rem; }
 .logfields dd { margin: .15rem 0 0; font-variant-numeric: tabular-nums; }
-.prose { display: grid; gap: 1.1rem; }
+.prose { display: grid; gap: 1.6rem; }
 .prose p { margin: 0; line-height: 1.85; }
 .prose h2 { margin: .75rem 0 0; font: 700 1.3rem/1.25 var(--display); }
 .prose figure { margin: .5rem 0; }
