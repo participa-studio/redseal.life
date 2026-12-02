@@ -305,6 +305,6 @@ a.ch:hover { color: var(--hull); }
 .nav-foot .arrows { letter-spacing: .02em; margin-right: .2rem; }
 .pager .pages button:disabled { color: var(--muted); opacity: .35; cursor: default; text-decoration: none; }
 
-/* Galley trial: body text set like the Crew text on the home page. */
+/* Galley trial: body text keeps its typeface, with the line spacing of the Crew text (about 35 px per line). */
 .galley-page .prose { gap: 1.1rem; }
-.galley-page .prose p { font: italic 400 1.375rem/1.6 "Cormorant Garamond", "Cormorant", Garamond, Georgia, serif; }
+.galley-page .prose p { line-height: 2.07; }
