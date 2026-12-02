@@ -124,7 +124,7 @@ h2.label::before {
 .logfields { display: grid; grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr)); gap: 1px; background: var(--rule); border: 1px solid var(--rule); font: 400 .8rem/1.4 var(--mono); }
 .logfields div { background: var(--field); padding: .5rem .65rem; min-width: 0; }
 .logfields dt { color: var(--muted); text-transform: uppercase; letter-spacing: .08em; font-size: .68rem; }
-.logfields dd { margin: .15rem 0 0; font-variant-numeric: tabular-nums; }
+.logfields dd { margin: .15rem 0 0; font-size: .85rem; font-variant-numeric: tabular-nums; } /* same size as the LOG line in the list */
 .prose { display: grid; gap: 1.1rem; }
 .prose p { margin: 0; line-height: 2.07; } /* the line spacing of the Crew text, about 35 px per line */
 .prose h2 { margin: .75rem 0 0; font: 700 1.3rem/1.25 var(--display); }
