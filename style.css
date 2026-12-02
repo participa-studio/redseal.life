@@ -272,6 +272,6 @@ a.ch:hover { color: var(--hull); }
 .prose .hip li { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .25rem 1rem; margin: 0; padding: .7rem 0; border-bottom: 1px dashed var(--rule); }
 .prose .hip .soon { color: var(--muted); font: 400 .8rem/1.6 var(--mono); text-transform: uppercase; letter-spacing: .04em; }
 .prose .thanks { border: 1px dashed var(--rule); padding: .75rem .9rem; color: var(--muted); font: 400 .875rem/1.6 var(--mono); }
-.prose .hip-head { margin: 2rem 0 0; color: var(--ink); font: 500 .88rem/1.5 var(--mono); text-transform: uppercase; letter-spacing: .04em; }
-.prose .hip-head span { display: block; color: var(--muted); font-weight: 400; text-transform: none; letter-spacing: 0; }
+.prose .hip-head { margin-bottom: 0; }
+.prose .hip-head span { display: block; margin-top: .2rem; color: var(--muted); font: 400 .88rem/1.5 var(--mono); }
 .prose .hip-head + .hip { margin-top: .6rem; }
