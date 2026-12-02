@@ -23,17 +23,28 @@
     return b;
   }
 
+  // Greyed-out arrows hold the place of the missing direction, so the arrows never move.
+  function off(label) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = label;
+    b.disabled = true;
+    b.setAttribute('aria-hidden', 'true');
+    b.tabIndex = -1;
+    return b;
+  }
+
   function show(n) {
     page = n;
     items.forEach(function (li, i) { li.hidden = i < (n - 1) * PER || i >= n * PER; });
     nav.textContent = '';
     var group = document.createElement('span');
     group.className = 'pages';
-    if (n > 1) group.appendChild(button('←←←', 'Newer entries', n - 1));
+    group.appendChild(n > 1 ? button('←←←', 'Newer entries', n - 1) : off('←←←'));
     var here = document.createElement('span');
     here.textContent = 'Page ' + n + ' of ' + total;
     group.appendChild(here);
-    if (n < total) group.appendChild(button('→→→', 'Older entries', n + 1));
+    group.appendChild(n < total ? button('→→→', 'Older entries', n + 1) : off('→→→'));
     nav.appendChild(group);
     var all = document.createElement('a');
     all.href = 'log/';
