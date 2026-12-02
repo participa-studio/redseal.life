@@ -305,3 +305,6 @@ a.ch:hover { color: var(--hull); }
 .nav-foot .arrows { letter-spacing: .02em; margin-right: .2rem; }
 .pager .pages button:disabled { color: var(--muted); opacity: .35; cursor: default; text-decoration: none; }
 
+
+/* Trial on LOG.019: facts values in grey (metadata, not links). */
+.facts-grey .logfields dd { color: var(--muted); }
