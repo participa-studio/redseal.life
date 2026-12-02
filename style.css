@@ -260,3 +260,9 @@ a.ch:hover { color: var(--hull); }
 .boat-facts .more { margin: .9rem 0 0; font: 500 .88rem/1.4 var(--mono); text-transform: uppercase; letter-spacing: .06em; }
 .boat-facts .more a { text-decoration-color: transparent; text-underline-offset: .35em; }
 .boat-facts .more a:hover { text-decoration-color: var(--hull); }
+
+/* The whole log entry opens the post; the Instagram and YouTube icons stay their own links. */
+.entries li { position: relative; cursor: pointer; }
+.entries .meta > a::after { content: ""; position: absolute; inset: 0; }
+.entries li:hover .meta > a { text-decoration-color: var(--hull); }
+.entries .ch { position: relative; z-index: 1; }
