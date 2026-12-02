@@ -271,3 +271,4 @@ a.ch:hover { color: var(--hull); }
 .prose .hip { list-style: none; margin: 1.5rem 0 0; padding: 0; border-top: 1px dashed var(--rule); }
 .prose .hip li { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .25rem 1rem; margin: 0; padding: .7rem 0; border-bottom: 1px dashed var(--rule); }
 .prose .hip .soon { color: var(--muted); font: 400 .8rem/1.6 var(--mono); text-transform: uppercase; letter-spacing: .04em; }
+.prose .thanks { border: 1px dashed var(--rule); padding: .75rem .9rem; color: var(--muted); font: 400 .875rem/1.6 var(--mono); }
