@@ -286,3 +286,4 @@ a.ch:hover { color: var(--hull); }
 .pager .pages button { font-size: 1.05rem; line-height: 1; }
 .pager .pages button { padding: .5rem .25rem; margin: -.5rem 0; letter-spacing: .02em; }
 .pager .pages button { font-size: 1.3rem; }
+.pager-sub .arrows { font-size: 1.3rem; line-height: 1; letter-spacing: .02em; vertical-align: -.08em; margin-left: .3rem; }
