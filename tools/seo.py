@@ -154,7 +154,9 @@ open(f,'w').write(t)
 
 # sitemap
 today=datetime.date.today().isoformat()
+boat_u=[f'  <url>\n    <loc>{SITE}/boat/</loc>\n    <lastmod>{today}</lastmod>\n    <image:image><image:loc>{SITE}/images/seal36-design-260.jpg</image:loc></image:image>\n  </url>']
 u=[f'  <url>\n    <loc>{SITE}/</loc>\n    <lastmod>{today}</lastmod>\n    <image:image><image:loc>{SITE}/images/red-seal-first-visit-full.jpg</image:loc></image:image>\n  </url>']
+u+=boat_u
 for p in posts:
     ims=''.join(f'\n    <image:image><image:loc>{html.escape(i)}</image:loc></image:image>' for i in p['imgs'][:20])
     u.append(f'  <url>\n    <loc>{p["url"]}</loc>\n    <lastmod>{today}</lastmod>{ims}\n  </url>')

@@ -256,3 +256,7 @@ a.ch:hover { color: var(--hull); }
 .prose .particulars th { width: 11rem; }
 .unv { color: var(--muted); }
 @media (max-width: 30rem) { .prose .particulars th { width: 7.5rem; padding-right: .75rem; } }
+/* Front page: link from the short boat table to the full data sheet. */
+.boat-facts .more { margin: .9rem 0 0; font: 500 .88rem/1.4 var(--mono); text-transform: uppercase; letter-spacing: .06em; }
+.boat-facts .more a { text-decoration-color: transparent; text-underline-offset: .35em; }
+.boat-facts .more a:hover { text-decoration-color: var(--hull); }
