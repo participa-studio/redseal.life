@@ -1,28 +1,25 @@
-# Red Seal
+# redseal.life
 
-The log and longer stories of Red Seal, a 1997 Seal 36 steel cutter.
+The log of Red Seal, a 1997 Van de Stadt Zeehond (Seal) 36 steel cutter.
 
-Website: https://redseal.life
+## Editing
 
-## How to add a log entry
+Edit in **Pages CMS**: https://app.pagescms.org, sign in with GitHub, choose `participa-studio/redseal.life`.
 
-1. Copy `_template/post.html` to `log/YYYY-MM-DD-short-title/index.html`.
-2. Write the title, date, entry number and text. Delete the "Draft" line.
-3. Put photos in `images/` and link them as shown in the template.
-4. Add the entry at the top of the list in `index.html`.
+- **Log**: one entry per post. New entry: fill the form, give it the next log number, save. The home page list, the List all page, the sitemap, the RSS feed and the search data update by themselves.
+- **Pages**: Galley and Hacks in Progress.
+- Photos upload into `images/` (log photos into `images/log/`). Videos go into `media/` and are placed in the text with a line like `{% include video.html src="/media/log/x.mp4" poster="/images/log/x-poster.jpg" label="What it shows" width="720" height="1280" %}`. A YouTube film: `{% include youtube.html id="VIDEO-ID" title="What it shows" tall=true %}`.
 
-## Licence
+GitHub Pages builds the site with Jekyll after every save; changes show in a few minutes.
 
-Text is licensed under CC BY 4.0 unless stated otherwise. See `LICENSE.txt`. Photos and the name Red Seal are not covered.
+## Structure
 
-## Search metadata
+- `_posts/` log entries (front matter fields + text)
+- `_layouts/` page frames: `default` (band, menu, footer), `post`, `page`, `hacks`
+- `_includes/` the log list, channel icons, SEO tags, video and YouTube blocks
+- `_data/seo.yml` keywords on every page
+- `index.html` home page; `galley.html`, `hacks.html`, `boat.html`, `log/index.html`
+- `style.css` all styles; after a change raise `css_version` in `_config.yml`
+- `logpages.js` shows the home log 5 entries at a time; `ripple.js` the water ripples
 
-After adding or changing an entry, run `python3 tools/seo.py`. It rewrites each page's
-description, keywords, Open Graph and structured data, and rebuilds `sitemap.xml` and `feed.xml`.
-Keywords per entry live in the `EXTRA` table at the top of the script.
-
-## Log pages
-
-The front page holds every entry; `logpages.js` shows 10 at a time inside the Log section,
-with Newer / Older buttons. The list lives in `tools/entries.json`, newest first. To add a post,
-put its record at the top of that file (add "ig" or "yt" with the post link if it is also on Instagram or YouTube), then run `python3 tools/paginate.py` and `python3 tools/seo.py`.
+The data sheet (`boat.html`) is kept up to date from the Notion Vessel Data Sheet and is edited in the file, not in Pages CMS.

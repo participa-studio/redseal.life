@@ -1,0 +1,22 @@
+# ─────────────────────────────────────────────────────────────
+# REDSEAL.LIFE — site settings
+# The site is built by GitHub Pages (Jekyll). Content is edited in Pages CMS
+# (https://app.pagescms.org, sign in with GitHub, choose this repository).
+# ─────────────────────────────────────────────────────────────
+title: Red Seal
+url: https://redseal.life
+lang: en-GB
+css_version: 86            # raise after every change to style.css
+
+exclude:
+  - README.md
+  - LICENSE.txt
+  - tools
+  - _template
+
+defaults:
+  - scope:
+      path: "_posts"
+    values:
+      layout: post
+      permalink: /log/:year-:month-:day-:title/

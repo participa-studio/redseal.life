@@ -1,0 +1,12 @@
+{%- comment -%}The log list, newest first. Used on the home page and on /log/.{%- endcomment -%}
+{%- assign by_log = site.posts | sort: 'log' | reverse -%}
+{%- for p in by_log %}
+      <li>
+        <a href="{{ include.prefix }}{{ p.url | remove_first: '/' }}" tabindex="-1" aria-hidden="true"><img class="thumb" src="{{ include.prefix }}{{ p.thumb | default: p.cover | remove_first: '/' }}" alt="" loading="lazy"></a>
+        <div class="meta">
+          <span class="logline">{% include channels.html p=p %}<time datetime="{{ p.date | date: '%Y-%m-%d' }}">LOG.{{ p.log | prepend: '00' | slice: -3, 3 }} · {{ p.date | date: '%-d %b %Y' }}</time></span>
+          <a href="{{ include.prefix }}{{ p.url | remove_first: '/' }}">{{ p.title }}</a>
+          <p>{{ p.summary }}</p>
+        </div>
+      </li>
+{%- endfor %}

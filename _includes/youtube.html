@@ -1,0 +1,2 @@
+{%- comment -%}A YouTube video or Short. Use: {% include youtube.html id="VIDEO-ID" title="What it shows" tall=true %}{%- endcomment -%}
+<iframe class="{% if include.tall %}tall-embed{% else %}embed{% endif %}" src="https://www.youtube-nocookie.com/embed/{{ include.id }}" title="{{ include.title | escape }}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
