@@ -252,3 +252,7 @@ a.ch:hover { color: var(--hull); }
 .lede-note .icon-link .ico { margin: 0 .1em; }
 .lede-note .icon-link:hover { color: var(--hull); }
 .nowrap { white-space: nowrap; }
+/* Full particulars page: tables inside the reading column; † marks values not yet confirmed aboard. */
+.prose .particulars th { width: 11rem; }
+.unv { color: var(--muted); }
+@media (max-width: 30rem) { .prose .particulars th { width: 7.5rem; padding-right: .75rem; } }
