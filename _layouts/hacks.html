@@ -13,7 +13,7 @@ layout: default
     <h2 class="hip-head">{{ page.list_heading }}{% if page.list_note %}<span>{{ page.list_note }}</span>{% endif %}</h2>
     <ul class="hip">
 {%- for item in page.projects %}
-      <li>{{ item }}</li>
+      <li>{% assign parts = item | split: "  " %}{% if parts.size > 1 %}<span class="hip-name"><span class="hip-icon" aria-hidden="true">{{ parts[0] }}</span>{{ parts | shift | join: "  " }}</span>{% else %}{{ item }}{% endif %}</li>
 {%- endfor %}
     </ul>
   </article>

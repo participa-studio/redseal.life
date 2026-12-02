@@ -290,6 +290,8 @@ a.ch:hover { color: var(--hull); }
 .prose .hip li { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .25rem 1rem; margin: 0; padding: .7rem 0; border-bottom: 1px dashed var(--rule); }
 .prose .hip .soon { color: var(--muted); font: 400 .8rem/1.6 var(--mono); text-transform: uppercase; letter-spacing: .04em; }
 .prose .thanks { border: 1px dashed var(--rule); padding: .75rem .9rem; color: var(--muted); font: 400 .875rem/1.6 var(--mono); }
+.prose .hip .hip-name { padding-left: 1.9rem; }
+.prose .hip .hip-icon { display: inline-block; width: 1.9rem; margin-left: -1.9rem; } /* emoji hangs left; a wrapped line aligns with the words */
 .prose .hip-head { margin-bottom: 0; }
 .prose .hip-head span { display: block; margin-top: .2rem; color: var(--muted); font: 400 .88rem/1.5 var(--mono); }
 .prose .hip-head + .hip { margin-top: .6rem; }
