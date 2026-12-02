@@ -125,8 +125,8 @@ h2.label::before {
 .logfields div { background: var(--field); padding: .5rem .65rem; min-width: 0; }
 .logfields dt { color: var(--muted); text-transform: uppercase; letter-spacing: .12em; font-size: .625rem; }
 .logfields dd { margin: .15rem 0 0; color: var(--muted); font-size: .85rem; text-transform: uppercase; letter-spacing: .04em; font-variant-numeric: tabular-nums; } /* grey capitals, the size of the LOG line in the list */
-.prose { display: grid; gap: 1.1rem; }
-.prose p { margin: 0; line-height: 2.07; } /* the line spacing of the Crew text, about 35 px per line */
+.prose { display: grid; gap: 1.3rem; }
+.prose p { margin: 0; line-height: 1.8; } /* lines within a paragraph clearly closer than the space between paragraphs */
 .prose ul, .prose ol { margin: 0; padding-left: 1.5rem; } /* no extra browser margins around lists */
 .prose p + ul, .prose p + ol { margin-top: -.55rem; } /* a list sits close to the line that introduces it */
 .prose li + li { margin-top: .25rem; }
