@@ -8,7 +8,7 @@ layout: default
 {% endif %}      <dl class="logfields">
         <div><dt>Date</dt><dd>{% if page.date_label %}{{ page.date_label }}{% else %}{{ page.date | date: '%a %-d %b %Y' }}{% endif %}</dd></div>
         <div><dt>Entry</dt><dd>LOG.{{ page.log | prepend: '00' | slice: -3, 3 }}</dd></div>
-{% if page.kind %}        <div><dt>Kind</dt><dd>{{ page.kind }}</dd></div>
+{% if page.kind %}        <div><dt>Type</dt><dd>{{ page.kind }}</dd></div>
 {% endif %}{% if page.where %}        <div><dt>Where</dt><dd>{{ page.where }}</dd></div>
 {% endif %}      </dl>
     </div>

@@ -57,7 +57,7 @@ content:
     type: number
     required: true
   - name: kind
-    label: Kind (e.g. First shared on Instagram, Note aboard, Guide)
+    label: Type (e.g. Passage, Refit, Paperwork, Guide)
     type: string
   - name: where
     label: Where
