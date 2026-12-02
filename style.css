@@ -283,7 +283,7 @@ a.ch:hover { color: var(--hull); }
 .pager-sub a:hover { text-decoration-color: var(--hull); }
 .pager:not([hidden]) + .pager-sub { border-top: 0; }
 .pager .pages { display: inline-flex; align-items: center; gap: .9rem; color: var(--muted); }
-.pager .pages button { font-size: 1.05rem; line-height: 1; }
-.pager .pages button { padding: .5rem .25rem; margin: -.5rem 0; letter-spacing: .02em; }
-.pager .pages button { font-size: 1.3rem; }
-.pager-sub .arrows { font-size: 1.3rem; line-height: 1; letter-spacing: .02em; vertical-align: -.08em; margin-left: .3rem; }
+.pager .pages button { line-height: 1; }
+.pager .pages button { padding: .5rem .25rem; margin: -.5rem 0; letter-spacing: .02em; font-size: inherit; }
+.pager-sub .arrows { letter-spacing: .02em; margin-left: .2rem; }
+.more .arrows { letter-spacing: .02em; margin-left: .2rem; }
