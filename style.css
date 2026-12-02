@@ -302,6 +302,13 @@ a.ch:hover { color: var(--hull); }
 .pager-sub a { text-decoration-color: transparent; text-underline-offset: .35em; }
 .pager-sub a:hover { text-decoration-color: var(--hull); }
 .pager:not([hidden]) + .pager-sub { border-top: 0; }
+/* Large screens: pages, List all and Hacks in Progress on one line. */
+@media (min-width: 48rem) {
+  .pager-row { display: flex; flex-wrap: wrap; align-items: center; margin-top: 1.5rem; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+  .pager-row .pager { margin: 0; border: 0; }
+  .pager-row .pager-sub { border: 0; }
+  .pager-row .pager:not([hidden]) + .pager-sub::before { content: "\2022"; display: inline-block; margin: 0 1.4rem; color: var(--muted); }
+}
 .pager .pages { display: inline-flex; align-items: center; gap: .9rem; color: var(--muted); }
 .pager .pages button { line-height: 1; }
 .pager .pages button { padding: .5rem .25rem; margin: -.5rem 0; letter-spacing: .02em; font-size: inherit; }
