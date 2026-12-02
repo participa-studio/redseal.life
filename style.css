@@ -75,18 +75,18 @@ h2.label {
   font: 600 1.175rem/1.3 var(--mono);
   text-transform: uppercase;
   letter-spacing: .1em;
-  color: var(--note-link, var(--ink));
+  color: var(--muted);
   border-bottom: 1px solid var(--rule);
   padding-bottom: .55rem;
 }
-/* The small waves from the log dates, in the title colour and at the title size. */
+/* Titles are grey (they are not links); the waves stay white as the section mark. */
 h2.label::before {
   content: "";
   flex: none;
   align-self: baseline;
   height: .975rem; /* the waves keep their size; the title type is set to sit under them */
   aspect-ratio: 216 / 134;
-  background: currentColor;
+  background: var(--note-link, var(--ink));
   -webkit-mask: url(images/brand/waves-title.png) center bottom / contain no-repeat;
   mask: url(images/brand/waves-title.png) center bottom / contain no-repeat;
 }
