@@ -1,0 +1,3 @@
+{%- comment -%}A video from /media. Use: {% include video.html src="/media/log/x.mp4" poster="/images/log/x-poster.jpg" label="What it shows" width="720" height="1280" %}. Taller than wide becomes a "tall" video automatically.{%- endcomment -%}
+{%- assign w = include.width | default: 720 | plus: 0 -%}{%- assign h = include.height | default: 720 | plus: 0 -%}
+<video{% if h > w %} class="tall"{% endif %} controls playsinline preload="metadata" poster="{{ include.poster }}" aria-label="{{ include.label | escape }}" width="{{ w }}" height="{{ h }}"{% if h > w %} style="aspect-ratio: {{ w }} / {{ h }}; --r: {{ w }} / {{ h }}"{% endif %}><source src="{{ include.src }}" type="video/mp4"></video>

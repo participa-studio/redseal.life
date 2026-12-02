@@ -1,0 +1,228 @@
+# ─────────────────────────────────────────────────────────────
+# PAGES CMS — the editing screen for redseal.life
+# Sign in at https://app.pagescms.org with GitHub and choose participa-studio/redseal.life.
+# Log posts and pages are forms. Save, and GitHub publishes the change in a few minutes.
+# merge: true keeps fields the forms do not show (photo sizes, layout…).
+# Videos and YouTube films sit in the text as {% include … %} lines: leave them as they are,
+# or copy one to add another.
+# ─────────────────────────────────────────────────────────────
+media:
+- name: images
+  label: Photos
+  input: images
+  output: /images
+  categories:
+  - image
+- name: media
+  label: Videos
+  input: media
+  output: /media
+  categories:
+  - video
+settings:
+  content:
+    merge: true
+
+content:
+- name: log
+  label: Log
+  type: collection
+  path: _posts
+  format: yaml-frontmatter
+  filename: '{year}-{month}-{day}-{primary}.html'
+  view:
+    fields: [title, log, date]
+    primary: title
+    sort: [log, date, title]
+    default:
+      sort: log
+      order: desc
+  fields:
+  - name: title
+    label: Title
+    type: string
+    required: true
+  - name: standfirst
+    label: Subtitle (optional, under the title)
+    type: string
+  - name: date
+    label: Date
+    type: date
+    required: true
+  - name: date_label
+    label: Date as shown, only when it is a range (e.g. 24–28 Apr 2026)
+    type: string
+  - name: log
+    label: Log number (next one after the last entry)
+    type: number
+    required: true
+  - name: kind
+    label: Kind (e.g. First shared on Instagram, Note aboard, Guide)
+    type: string
+  - name: where
+    label: Where
+    type: string
+  - name: cover
+    label: Cover photo
+    type: image
+    options:
+      media: images
+      path: images/log
+  - name: cover_alt
+    label: Cover photo description (for screen readers)
+    type: string
+  - name: cover_position
+    label: Cover crop focus (optional, e.g. 50% 30%; first number left–right, second top–bottom)
+    type: string
+  - name: summary
+    label: Line in the log list (one sentence)
+    type: text
+    required: true
+  - name: description
+    label: Search description (optional, one or two sentences for Google; empty = the line above)
+    type: text
+  - name: instagram
+    label: Instagram post link (optional)
+    type: string
+  - name: youtube
+    label: YouTube link (optional)
+    type: string
+  - name: keywords
+    label: Search keywords for this entry
+    type: string
+    list: true
+  - name: body
+    label: Text
+    type: rich-text
+    options:
+      format: html
+      media: images
+      path: images/log
+      preserve:
+      - { start: '{{', end: '}}' }
+      - { start: '{%', end: '%}' }
+      html:
+        keep: [div.gallery]
+  - name: photos
+    label: Photos at the end (optional; photos can also go in the text)
+    type: object
+    list: true
+    fields:
+    - name: image
+      label: Photo
+      type: image
+      options:
+        media: images
+        path: images/log
+    - name: alt
+      label: Description (for screen readers)
+      type: string
+    - name: caption
+      label: Caption (optional)
+      type: string
+
+- name: pages
+  label: Pages
+  type: group
+  items:
+  - name: galley
+    label: Galley
+    type: file
+    path: galley.html
+    format: yaml-frontmatter
+    fields:
+    - name: title
+      label: Title
+      type: string
+    - name: standfirst
+      label: Subtitle
+      type: string
+    - name: cover
+      label: Cover photo
+      type: image
+      options:
+        media: images
+    - name: cover_alt
+      label: Cover photo description
+      type: string
+    - name: cover_position
+      label: Cover crop focus (optional, e.g. 50% 30%)
+      type: string
+    - name: description
+      label: Search description
+      type: text
+    - name: body
+      label: Text
+      type: rich-text
+      options:
+        format: html
+        media: images
+    - name: photos
+      label: Photos
+      type: object
+      list: true
+      fields:
+      - name: image
+        label: Photo
+        type: image
+        options:
+          media: images
+      - name: alt
+        label: Description (for screen readers)
+        type: string
+      - name: caption
+        label: Caption
+        type: string
+
+  - name: hacks
+    label: Hacks in Progress
+    type: file
+    path: hacks.html
+    format: yaml-frontmatter
+    fields:
+    - name: title
+      label: Title
+      type: string
+    - name: standfirst
+      label: Subtitle
+      type: string
+    - name: cover
+      label: Cover photo
+      type: image
+      options:
+        media: images
+    - name: cover_alt
+      label: Cover photo description
+      type: string
+    - name: cover_position
+      label: Cover crop focus (optional, e.g. 40% 10%)
+      type: string
+    - name: noindex
+      label: Hide from search engines
+      type: boolean
+    - name: description
+      label: Search description
+      type: text
+    - name: body
+      label: Intro
+      type: rich-text
+      options:
+        format: html
+        media: images
+    - name: thanks
+      label: Thank-you note (dashed box)
+      type: rich-text
+      options:
+        format: html
+        media: false
+    - name: list_heading
+      label: List title
+      type: string
+    - name: list_note
+      label: Line under the list title
+      type: string
+    - name: projects
+      label: Projects (drag to reorder)
+      type: string
+      list: true
+

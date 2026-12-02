@@ -1,0 +1,19 @@
+---
+layout: default
+---
+  <article class="prose">
+    <div class="entry-head">
+      <h1>{{ page.title }}</h1>
+{% if page.standfirst %}      <p class="standfirst">{{ page.standfirst }}</p>
+{% endif %}    </div>
+{{ content }}
+{% if page.thanks %}
+    <div class="thanks">{{ page.thanks }}</div>
+{% endif %}
+    <h2 class="hip-head">{{ page.list_heading }}{% if page.list_note %}<span>{{ page.list_note }}</span>{% endif %}</h2>
+    <ul class="hip">
+{%- for item in page.projects %}
+      <li>{{ item }}</li>
+{%- endfor %}
+    </ul>
+  </article>

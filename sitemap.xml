@@ -1,148 +1,26 @@
+---
+layout: null
+permalink: /sitemap.xml
+---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://redseal.life/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <image:image><image:loc>https://redseal.life/images/red-seal-first-visit-full.jpg</image:loc></image:image>
+    <loc>{{ site.url }}/</loc>
+    <lastmod>{{ site.time | date: '%Y-%m-%d' }}</lastmod>
+    <image:image><image:loc>{{ site.url }}/images/red-seal-first-visit-full.jpg</image:loc></image:image>
   </url>
+{%- for pg in site.pages %}{% if pg.url == '/' or pg.noindex or pg.layout == nil or pg.url contains '.xml' %}{% continue %}{% endif %}
   <url>
-    <loc>https://redseal.life/boat/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <image:image><image:loc>https://redseal.life/images/seal36-design-260.jpg</image:loc></image:image>
+    <loc>{{ site.url }}{{ pg.url }}</loc>
+    <lastmod>{{ site.time | date: '%Y-%m-%d' }}</lastmod>{% if pg.cover %}
+    <image:image><image:loc>{{ site.url }}{{ pg.cover }}</image:loc></image:image>{% endif %}
   </url>
+{%- endfor %}
+{%- assign by_log = site.posts | sort: 'log' | reverse %}{% for p in by_log %}
   <url>
-    <loc>https://redseal.life/log/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>{{ site.url }}{{ p.url }}</loc>
+    <lastmod>{{ site.time | date: '%Y-%m-%d' }}</lastmod>
+    <image:image><image:loc>{{ site.url }}{{ p.cover }}</image:loc></image:image>
   </url>
-  <url>
-    <loc>https://redseal.life/galley/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://redseal.life/log/2026-11-30-registering-a-pleasure-boat-in-the-netherlands/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <image:image><image:loc>https://redseal.life/images/log/2026-11-30-registration-flags.jpg</image:loc></image:image>
-    <image:image><image:loc>https://redseal.life/images/log/2026-11-30-registration-old-number.jpg</image:loc></image:image>
-    <image:image><image:loc>https://redseal.life/images/log/2026-11-30-registration-historical-1.jpg</image:loc></image:image>
-    <image:image><image:loc>https://redseal.life/images/log/2026-11-30-registration-historical-2.jpg</image:loc></image:image>
-    <image:image><image:loc>https://redseal.life/images/log/2026-11-30-registration-inspector.jpg</image:loc></image:image>
-    <image:image><image:loc>https://redseal.life/images/log/2026-11-30-registration-new-plate.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://redseal.life/log/2026-11-30-she-is-dutch-again/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <image:image><image:loc>https://redseal.life/images/log/2026-11-30-registration-new-plate.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://redseal.life/log/2026-11-29-it-is-real-now/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <image:image><image:loc>https://redseal.life/images/2026-11-29-monnickendam-harbour.jpg</image:loc></image:image>
-    <image:image><image:loc>https://redseal.life/images/2026-11-29-mermaid-gable-stone.jpg</image:loc></image:image>
-    <image:image><image:loc>https://redseal.life/images/2026-11-29-moon-halo.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://redseal.life/log/2026-11-28-winterising-through-an-early-november-freeze/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <image:image><image:loc>https://redseal.life/images/log/2026-11-28-log-014-1-poster.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://redseal.life/log/2026-10-05-every-niche-gets-measured/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <image:image><image:loc>https://redseal.life/images/log/2026-10-05-spice-mills-01.jpg</image:loc></image:image>
-    <image:image><image:loc>https://redseal.life/images/log/2026-10-05-spice-mills-02.jpg</image:loc></image:image>
-    <image:image><image:loc>https://redseal.life/images/log/2026-10-05-spice-mills-03.jpg</image:loc></image:image>
-    <image:image><image:loc>https://redseal.life/images/log/2026-10-05-spice-mills-04.jpg</image:loc></image:image>
-    <image:image><image:loc>https://redseal.life/images/log/2026-10-05-spice-mills-05.jpg</image:loc></image:image>
-    <image:image><image:loc>https://redseal.life/images/log/2026-10-05-spice-mills-06.jpg</image:loc></image:image>
-    <image:image><image:loc>https://redseal.life/images/log/2026-10-05-spice-mills-07.jpg</image:loc></image:image>
-    <image:image><image:loc>https://redseal.life/images/log/2026-10-05-spice-mills-08.jpg</image:loc></image:image>
-    <image:image><image:loc>https://redseal.life/images/log/2026-10-05-spice-mills-09.jpg</image:loc></image:image>
-    <image:image><image:loc>https://redseal.life/images/log/2026-10-05-spice-mills-10.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://redseal.life/log/2026-08-12-the-partial-solar-eclipse-from-her-deck/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <image:image><image:loc>https://redseal.life/images/log/2026-08-12-log-012-1-poster.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://redseal.life/log/2026-07-24-a-friendly-community-makerspace/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <image:image><image:loc>https://redseal.life/images/log/2026-07-24-galley.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://redseal.life/log/2026-07-15-the-original-certification-plate/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <image:image><image:loc>https://redseal.life/images/log/2026-07-15-log-010-1.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://redseal.life/log/2026-07-12-after-and-before/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <image:image><image:loc>https://redseal.life/images/log/2026-07-12-log-009-1.jpg</image:loc></image:image>
-    <image:image><image:loc>https://redseal.life/images/log/2026-07-12-log-009-2.jpg</image:loc></image:image>
-    <image:image><image:loc>https://redseal.life/images/log/2026-07-12-log-009-flower.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://redseal.life/log/2026-06-24-paperwork-limbo/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <image:image><image:loc>https://redseal.life/images/log/2026-06-24-log-008-1-poster.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://redseal.life/log/2026-05-27-earlier-archaeology-moments/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <image:image><image:loc>https://redseal.life/images/log/2026-05-27-log-007-1.jpg</image:loc></image:image>
-    <image:image><image:loc>https://redseal.life/images/log/2026-05-27-log-007-2.jpg</image:loc></image:image>
-    <image:image><image:loc>https://redseal.life/images/log/2026-05-27-log-007-3.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://redseal.life/log/2026-05-26-red-primer-on-bare-steel-before-the-splash/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <image:image><image:loc>https://redseal.life/images/log/2026-05-26-log-006-1.jpg</image:loc></image:image>
-    <image:image><image:loc>https://redseal.life/images/log/2026-05-26-log-006-2.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://redseal.life/log/2026-05-22-branding-my-boat/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <image:image><image:loc>https://redseal.life/images/log/2026-08-23-mat-red-seal.jpg</image:loc></image:image>
-    <image:image><image:loc>https://redseal.life/images/log/2026-08-23-mat-stairs-template.jpg</image:loc></image:image>
-    <image:image><image:loc>https://redseal.life/images/log/2026-08-23-mat-stairs.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://redseal.life/log/2026-04-24-bringing-her-home/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <image:image><image:loc>https://redseal.life/images/log/2026-04-24-passage-cover.jpg</image:loc></image:image>
-    <image:image><image:loc>https://redseal.life/images/log/2026-04-24-passage-on-deck.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://redseal.life/log/2026-04-17-why-red-seal/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <image:image><image:loc>https://redseal.life/images/log/2026-04-17-log-004-1.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://redseal.life/log/2026-03-24-haul-out-day/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <image:image><image:loc>https://redseal.life/images/log/2026-03-24-log-005-1.jpg</image:loc></image:image>
-    <image:image><image:loc>https://redseal.life/images/log/2026-03-24-log-005-2.jpg</image:loc></image:image>
-    <image:image><image:loc>https://redseal.life/images/log/2026-03-24-log-005-3.jpg</image:loc></image:image>
-    <image:image><image:loc>https://redseal.life/images/log/2026-03-24-log-005-5.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://redseal.life/log/2026-03-21-the-zeehond-36-it-is/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <image:image><image:loc>https://redseal.life/images/log/2026-03-21-log-003-1.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://redseal.life/log/2026-03-14-i-put-a-down-payment/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <image:image><image:loc>https://redseal.life/images/log/2026-03-14-log-002-1.jpg</image:loc></image:image>
-    <image:image><image:loc>https://redseal.life/images/log/2026-03-14-log-002-2.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://redseal.life/log/2026-02-13-i-flew-north-to-meet-her/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <image:image><image:loc>https://redseal.life/images/red-seal-first-visit-full.jpg</image:loc></image:image>
-    <image:image><image:loc>https://redseal.life/images/log/2026-02-13-first-visit-1-pontoon.jpg</image:loc></image:image>
-    <image:image><image:loc>https://redseal.life/images/log/2026-02-13-first-visit-2-mast.jpg</image:loc></image:image>
-    <image:image><image:loc>https://redseal.life/images/log/2026-02-13-first-visit-3-bow.jpg</image:loc></image:image>
-    <image:image><image:loc>https://redseal.life/images/log/2026-02-13-first-visit-4-cockpit.jpg</image:loc></image:image>
-  </url>
+{%- endfor %}
 </urlset>

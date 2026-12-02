@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{% if page.title_tag %}{{ page.title_tag }}{% else %}{{ page.title }} · Red Seal{% endif %}</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="{{ page.description | default: page.summary | escape }}">
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+{% include seo.html %}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="/style.css?v={{ site.css_version }}">
+<script data-goatcounter="https://redseal.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+{% if page.cover %}<header class="cover">
+  <img src="{{ page.cover }}"{% if page.cover_width %} width="{{ page.cover_width }}" height="{{ page.cover_height }}"{% endif %} alt="{{ page.cover_alt | escape }}"{% if page.cover_position %} style="object-position: {{ page.cover_position }}"{% endif %}>
+</header>
+{% endif %}<div class="band">
+  <div class="band-inner">
+    <p class="brand"><a href="/"><span class="shield"><img src="/images/brand/mark-white.png" width="240" height="302" alt=""></span><img class="wordmark" src="/images/brand/wordmark-white.png" width="636" height="152" alt="Red Seal"></a></p>
+  </div>
+</div>
+<main class="wrap">
+
+{{ content }}
+
+  <nav class="nav nav-foot" aria-label="{% if page.layout == 'post' %}Log{% else %}Back{% endif %}">
+    {% if page.layout == 'post' %}<a href="/#log">← All entries</a>{% else %}<a href="/">← Home</a>{% endif %}
+  </nav>
+
+  <footer class="foot">
+    <span>Text licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</span>
+  </footer>
+
+</main>
+<script src="/ripple.js" defer></script>
+</body>
+</html>

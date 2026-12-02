@@ -1,0 +1,11 @@
+---
+layout: default
+---
+  <article class="prose">
+    <div class="entry-head">
+      <h1>{{ page.heading | default: page.title }}</h1>
+{% if page.standfirst %}      <p class="standfirst">{{ page.standfirst }}</p>
+{% endif %}    </div>
+{{ content }}
+{% include photos.html photos=page.photos %}
+  </article>

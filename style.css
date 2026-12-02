@@ -287,3 +287,4 @@ a.ch:hover { color: var(--hull); }
 .pager .pages button { padding: .5rem .25rem; margin: -.5rem 0; letter-spacing: .02em; font-size: inherit; }
 .pager-sub .arrows { letter-spacing: .02em; margin-left: .2rem; }
 .more .arrows { letter-spacing: .02em; margin-left: .2rem; }
+.prose .thanks p { margin: 0; font: inherit; color: inherit; }
