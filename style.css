@@ -127,7 +127,7 @@ h2.label::before {
 .logfields dd { margin: .15rem 0 0; font-size: .85rem; font-variant-numeric: tabular-nums; } /* same size as the LOG line in the list */
 .prose { display: grid; gap: 1.1rem; }
 .prose p { margin: 0; line-height: 2.07; } /* the line spacing of the Crew text, about 35 px per line */
-.prose h2 { margin: .75rem 0 0; font: 700 1.3rem/1.25 var(--display); }
+.prose h2 { margin: 1.5rem 0 -.55rem; /* closer to its own paragraph than to the one before */ font: 700 1.3rem/1.25 var(--display); }
 .prose figure { margin: .5rem 0; }
 .prose figure img { width: 100%; height: auto; display: block; }
 .prose figcaption { font: 400 .8rem/1.5 var(--mono); color: var(--muted); margin-top: .4rem; }
