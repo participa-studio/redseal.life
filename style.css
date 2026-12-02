@@ -125,8 +125,8 @@ h2.label::before {
 .logfields div { background: var(--field); padding: .5rem .65rem; min-width: 0; }
 .logfields dt { color: var(--muted); text-transform: uppercase; letter-spacing: .08em; font-size: .68rem; }
 .logfields dd { margin: .15rem 0 0; font-variant-numeric: tabular-nums; }
-.prose { display: grid; gap: 1.6rem; }
-.prose p { margin: 0; line-height: 1.85; }
+.prose { display: grid; gap: 1.1rem; }
+.prose p { margin: 0; line-height: 2.07; } /* the line spacing of the Crew text, about 35 px per line */
 .prose h2 { margin: .75rem 0 0; font: 700 1.3rem/1.25 var(--display); }
 .prose figure { margin: .5rem 0; }
 .prose figure img { width: 100%; height: auto; display: block; }
@@ -305,6 +305,3 @@ a.ch:hover { color: var(--hull); }
 .nav-foot .arrows { letter-spacing: .02em; margin-right: .2rem; }
 .pager .pages button:disabled { color: var(--muted); opacity: .35; cursor: default; text-decoration: none; }
 
-/* Galley trial: body text keeps its typeface, with the line spacing of the Crew text (about 35 px per line). */
-.galley-page .prose { gap: 1.1rem; }
-.galley-page .prose p { line-height: 2.07; }
