@@ -127,6 +127,7 @@ h2.label::before {
 .logfields dd { margin: .15rem 0 0; color: var(--muted); font-size: .85rem; text-transform: uppercase; letter-spacing: .04em; font-variant-numeric: tabular-nums; } /* grey capitals, the size of the LOG line in the list */
 .prose { display: grid; gap: 1.3rem; }
 .prose p { margin: 0; line-height: 1.8; } /* lines within a paragraph clearly closer than the space between paragraphs */
+@media (min-width: 40rem) { .prose p { line-height: 1.7; } } /* wider lines on computers need a little less air */
 .prose ul, .prose ol { margin: 0; padding-left: 1.5rem; } /* no extra browser margins around lists */
 .prose p + ul, .prose p + ol { margin-top: -.55rem; } /* a list sits close to the line that introduces it */
 .prose li + li { margin-top: .25rem; }
