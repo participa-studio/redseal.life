@@ -288,3 +288,4 @@ a.ch:hover { color: var(--hull); }
 .pager-sub .arrows { letter-spacing: .02em; margin-left: .2rem; }
 .more .arrows { letter-spacing: .02em; margin-left: .2rem; }
 .prose .thanks p { margin: 0; font: inherit; color: inherit; }
+.nav-foot .arrows { letter-spacing: .02em; margin-right: .2rem; }
