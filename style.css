@@ -72,7 +72,7 @@ h2.label {
   align-items: baseline;
   gap: .55rem;
   margin: 0 0 1rem;
-  font: 600 1.25rem/1.3 var(--mono);
+  font: 600 1.1rem/1.3 var(--mono);
   text-transform: uppercase;
   letter-spacing: .1em;
   color: var(--note-link, var(--ink));
@@ -84,8 +84,9 @@ h2.label::before {
   content: "";
   flex: none;
   align-self: baseline;
-  height: .78em;
-  aspect-ratio: 216 / 124;
+  height: .7em;
+  height: 1cap; /* exactly the height of the capital letters */
+  aspect-ratio: 216 / 134;
   background: currentColor;
   -webkit-mask: url(images/brand/waves-title.png) center bottom / contain no-repeat;
   mask: url(images/brand/waves-title.png) center bottom / contain no-repeat;
