@@ -48,7 +48,7 @@
     nav.appendChild(group);
     var all = document.createElement('a');
     all.href = 'log/';
-    all.textContent = 'List all';
+    all.textContent = 'All posts';
     nav.appendChild(all);
     nav.hidden = false;
   }
