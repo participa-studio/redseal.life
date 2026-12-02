@@ -1,4 +1,4 @@
-// Thin ripples spreading slowly across the whole window, like drops on still water.
+// Thin ripples on the page, like drops on still water: one when the page opens, then only where visitors touch or move the mouse.
 // White in dark mode, a soft grey in light mode. Skipped for visitors who ask for reduced motion.
 (function () {
   if (!window.matchMedia || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -24,10 +24,10 @@
   }
 
   function frame(t) {
-    if (!next) next = t + 400;
-    if (t > next) {
-      drops.push({ x: Math.random() * w, y: Math.random() * h, born: t, life: 5200 + Math.random() * 2000 });
-      next = t + 1400 + Math.random() * 2200;
+    if (!next) {
+      // One drop when the page opens; after that only touch and mouse stir the water.
+      next = 1;
+      drops.push({ x: w * (0.3 + Math.random() * 0.4), y: h * (0.25 + Math.random() * 0.3), born: t + 400, life: 6000 });
     }
     ctx.clearRect(0, 0, w, h);
     var d = isDark();
@@ -38,6 +38,7 @@
     drops = drops.filter(function (p) {
       var age = (t - p.born) / p.life;
       if (age >= 1) return false;
+      if (age < 0) return true;
       for (var k = 0; k < 3; k++) {
         var r = age * reach * (p.scale || 1) - k * 14;
         if (r <= 0) continue;
