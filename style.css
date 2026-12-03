@@ -118,8 +118,9 @@ h2.label::before {
 .elsewhere .ico { width: 1.05em; height: 1.05em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; }
 .elsewhere .ico .dot { fill: currentColor; stroke: none; }
 /* Urucum flower beside the Elsewhere list, as tall as the list. */
-.elsewhere-row { display: flex; align-items: center; gap: 1.1rem; }
-.elsewhere-row .urucum { flex: none; height: 3.6rem; width: auto; color: var(--hull); }
+.elsewhere-row { display: flex; align-items: center; gap: 2.2rem; padding: 1.4rem 0 .6rem 1.6rem; }
+.elsewhere-row .urucum { flex: none; height: 6.5rem; width: auto; color: var(--note-link, var(--ink)); transform: rotate(-9deg) translateY(.5rem); }
+@media (max-width: 30rem) { .elsewhere-row { gap: 1.4rem; padding-left: .6rem; } .elsewhere-row .urucum { height: 5rem; } }
 
 /* Entry page */
 .entry-head { display: grid; gap: 1rem; }
