@@ -126,7 +126,8 @@ h2.label::before {
 .elsewhere-row .elsewhere { position: relative; z-index: 2; margin: -.575rem 0 0 -2.3rem; }
 .elsewhere-row .elsewhere li { display: flex; align-items: center; gap: 1.1rem; }
 .elsewhere-row .elsewhere span { justify-content: flex-end; }
-@media (max-width: 30rem) { .elsewhere-row { gap: 1.3rem; padding-left: 1.6rem; } .elsewhere-row .urucum { height: 5.76rem; margin-top: -1.85rem; margin-bottom: -.71rem; } .elsewhere-row .elsewhere { margin-left: -1.4rem; gap: .15rem; } .elsewhere-row .elsewhere li { gap: .8rem; } .elsewhere-row .elsewhere span { min-width: 7rem; } }
+@media (max-width: 30rem) { .elsewhere-row { gap: 1.3rem; padding-left: 1.6rem; } .elsewhere-row .urucum { height: 6.6rem; margin-top: -1.85rem; margin-bottom: -1.55rem; } .elsewhere-row .elsewhere { margin-left: -2.225rem; gap: .15rem; } .elsewhere-row .elsewhere li { gap: .8rem; } .elsewhere-row .elsewhere span { min-width: 7rem; } }
+@media (max-width: 24rem) { .elsewhere-row { padding-left: .9rem; } .elsewhere-row .elsewhere { font-size: .85rem; } .elsewhere-row .elsewhere span { min-width: 6.3rem; } }
 
 /* Entry page */
 .entry-head { display: grid; gap: 1rem; }
