@@ -114,7 +114,8 @@ h2.label::before {
 
 /* Elsewhere */
 .elsewhere { list-style: none; margin: 0; padding: 0; display: grid; gap: .4rem; font: 400 .95rem/1.5 var(--mono); }
-.elsewhere span { color: var(--muted); display: inline-flex; align-items: center; gap: .45rem; min-width: 7rem; }
+.elsewhere li { display: flex; align-items: baseline; } /* label and handle share one baseline */
+.elsewhere span { color: var(--muted); display: inline-flex; align-items: center; gap: .45rem; min-width: 8.4rem; }
 .elsewhere .ico { width: 1.05em; height: 1.05em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; }
 .elsewhere .ico .dot { fill: currentColor; stroke: none; }
 /* Urucum flower: sits towards the right of the Elsewhere section (its right edge about where the Crew text ends), a third of it above the divider, over the gap below Crew. */
