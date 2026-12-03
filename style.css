@@ -332,3 +332,17 @@ a.ch:hover { color: var(--hull); }
 .pager .pages button:disabled { color: var(--muted); opacity: .35; cursor: default; text-decoration: none; }
 /* Source lists: the publisher before the colon in grey, only the link itself is underlined. */
 .prose .src { color: var(--muted); }
+/* Galley recipe: meta line, numbered steps with square photos, credit. */
+.recipe-note { font: 400 .8rem/1.5 var(--mono); color: var(--muted); border: 1px dashed var(--rule); padding: .6rem .8rem; }
+.recipe-meta { display: flex; flex-wrap: wrap; gap: .5rem 2rem; margin: 1.5rem 0; font: 400 .85rem/1.5 var(--mono); }
+.recipe-meta div { display: flex; gap: .5rem; }
+.recipe-meta dt { color: var(--muted); }
+.recipe-meta dd { margin: 0; }
+.steps { list-style: none; counter-reset: step; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: 1.75rem 1.5rem; }
+.steps li { counter-increment: step; margin: 0; }
+.steps li:first-child { grid-column: 1 / -1; }
+.steps figure { margin: 0 0 .6rem; }
+.steps img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
+.steps p { margin: 0; }
+.steps p::before { content: counter(step, decimal-leading-zero) "  "; font: 500 .8rem/1 var(--mono); color: var(--muted); }
+.credit { font: 400 .8rem/1.6 var(--mono); color: var(--muted); margin-top: 2rem; }
