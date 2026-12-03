@@ -332,8 +332,8 @@ a.ch:hover { color: var(--hull); }
 .pager .pages button:disabled { color: var(--muted); opacity: .35; cursor: default; text-decoration: none; }
 /* Source lists: the publisher before the colon in grey, only the link itself is underlined. */
 .prose .src { color: var(--muted); }
-/* Galley recipe: facts box (Serves and Time a quarter each, Tools half), numbered steps with square photos, credit. */
-.recipe-facts { grid-template-columns: 1fr 1fr 2fr; }
+/* Galley recipe: facts box (Serves and Time only as wide as their content, Tools takes the rest), numbered steps with square photos, credit. */
+.recipe-facts { grid-template-columns: max-content max-content 1fr; }
 .prose .steps { list-style: none; counter-reset: step; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: 1.75rem 1.5rem; }
 .steps li { counter-increment: step; margin: 0; }
 .steps li:first-child { grid-column: 1 / -1; }
@@ -341,4 +341,4 @@ a.ch:hover { color: var(--hull); }
 .steps img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
 .steps p { margin: 0; }
 .steps p::before { content: counter(step, decimal-leading-zero) "  "; font: 500 .8rem/1 var(--mono); color: var(--muted); }
-.credit { font: 400 .8rem/1.6 var(--mono); color: var(--muted); margin-top: 2rem; }
+.credit { font: 400 .8rem/1.6 var(--mono); color: var(--muted); }
