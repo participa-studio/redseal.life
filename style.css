@@ -117,8 +117,9 @@ h2.label::before {
 .elsewhere span { color: var(--muted); display: inline-flex; align-items: center; gap: .45rem; min-width: 7rem; }
 .elsewhere .ico { width: 1.05em; height: 1.05em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; }
 .elsewhere .ico .dot { fill: currentColor; stroke: none; }
-/* Follow list lines up with the Crew text column (photo 9rem + grid gap + text padding), on screens wider than a phone. */
-@media (min-width: 30.01rem) { .elsewhere { margin-left: calc(9rem + 1.25rem - 10px + 20px); } }
+/* Urucum flower beside the Elsewhere list, as tall as the list. */
+.elsewhere-row { display: flex; align-items: center; gap: 1.1rem; }
+.elsewhere-row .urucum { flex: none; height: 3.6rem; width: auto; color: var(--hull); }
 
 /* Entry page */
 .entry-head { display: grid; gap: 1rem; }
