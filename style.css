@@ -118,13 +118,15 @@ h2.label::before {
 .elsewhere .ico { width: 1.05em; height: 1.05em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; }
 .elsewhere .ico .dot { fill: currentColor; stroke: none; }
 /* Urucum flower beside the Elsewhere list, as tall as the list. */
-.elsewhere-row { display: flex; align-items: center; gap: 2rem; padding: 0 0 0 1.6rem; }
-.elsewhere-row .urucum { flex: none; position: relative; height: 7.475rem; width: auto; margin: -1.9rem 0 -1.3rem; color: var(--rule); transform: rotate(-9deg); }
+.elsewhere-row { display: flex; align-items: flex-start; gap: 2rem; padding: 0 0 0 1.6rem; }
+.elsewhere-row .urucum { flex: none; position: relative; height: 8.6rem; width: auto; margin: -1.9rem 0 -2.4rem; color: var(--rule); transform: rotate(-9deg); }
 .elsewhere-row .urucum { z-index: 1; }
 .elsewhere-row .urucum > path:first-of-type { fill: var(--paper); } /* solid petals hide the divider line behind them */
+/* The list sits as far below the divider as the title sits above it, tucked into the gap between the petals. */
+.elsewhere-row .elsewhere { position: relative; z-index: 2; margin: -.575rem 0 0 -4.2rem; }
 .elsewhere-row .elsewhere li { display: flex; align-items: center; gap: 1.1rem; }
 .elsewhere-row .elsewhere span { justify-content: flex-end; }
-@media (max-width: 30rem) { .elsewhere-row { gap: 1.3rem; padding-left: .4rem; } .elsewhere-row .urucum { height: 5.75rem; margin-top: -1.5rem; } .elsewhere-row .elsewhere span { min-width: 7rem; } }
+@media (max-width: 30rem) { .elsewhere-row { gap: 1.3rem; padding-left: .4rem; } .elsewhere-row .urucum { height: 6.6rem; margin-top: -1.5rem; margin-bottom: -1.9rem; } .elsewhere-row .elsewhere { margin-left: -3.2rem; } .elsewhere-row .elsewhere span { min-width: 7rem; } }
 
 /* Entry page */
 .entry-head { display: grid; gap: 1rem; }
