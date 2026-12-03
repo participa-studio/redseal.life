@@ -125,6 +125,22 @@ content:
   label: Pages
   type: group
   items:
+  - name: home
+    label: Home (intro and Crew)
+    type: file
+    path: index.html
+    format: yaml-frontmatter
+    fields:
+    - name: intro
+      label: Intro (the line under the logo)
+      type: text
+    - name: crew
+      label: Crew text
+      type: rich-text
+      options:
+        format: html
+        media: false
+
   - name: galley
     label: Galley
     type: file
