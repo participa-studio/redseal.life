@@ -346,6 +346,7 @@ a.ch:hover { color: var(--hull); }
 .credit { font: 400 .8rem/1.6 var(--mono); color: var(--muted); }
 /* Galley shelf: the recipe list, built like the log list, with square photos. */
 .shelf .thumb { aspect-ratio: 1; }
+.prose .shelf { padding-left: 0; } /* no list indent on the Galley page */
 .shelf .logline { font: 400 .85rem/1.6 var(--mono); color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
 /* Two photos side by side under one caption (Galley page). */
 .gallery-pair { margin: 0; }
