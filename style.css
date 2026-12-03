@@ -361,7 +361,7 @@ section[id], [id].label { scroll-margin-top: 1.5rem; }
 /* Crew letter signature */
 .keeper-text p.signature { display: flex; align-items: baseline; gap: .9rem; margin-top: .2rem; font: italic 500 2.4rem/1 "Cormorant Garamond", "Cormorant", Garamond, Georgia, serif; color: var(--ink); }
 .keeper-text p.signature time { font: 400 .78rem/1 var(--mono); font-style: normal; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
-.keeper-text p.signature { display: block; position: relative; justify-self: end; width: max-content; margin-top: -.4rem; }
+.keeper-text p.signature { display: block; position: relative; justify-self: start; width: max-content; margin-left: 66.6%; transform: translateX(-50%); margin-top: -.4rem; }
 .keeper-text p.signature .sig { position: absolute; left: 43%; bottom: .5rem; transform: translateX(-22%); height: 4rem; width: auto; color: var(--muted); pointer-events: none; }
 .keeper-text p.signature time { display: block; }
-@media (max-width: 30rem) { .keeper-text p.signature { margin-top: 2.6rem; } }
+@media (max-width: 30rem) { .keeper-text p.signature { margin-top: 2.6rem; justify-self: end; margin-left: 0; transform: none; } }
