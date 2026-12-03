@@ -334,6 +334,7 @@ a.ch:hover { color: var(--hull); }
 .prose .src { color: var(--muted); }
 /* Galley recipe: facts box (Serves and Time only as wide as their content, Tools takes the rest), numbered steps with square photos, credit. */
 .recipe-facts { grid-template-columns: max-content max-content 1fr; }
+.ing-note { display: block; font: 400 .8rem/1.5 var(--mono); color: var(--muted); margin: .15rem 0 .2rem; }
 .prose .steps { list-style: none; counter-reset: step; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: 1.75rem 1.5rem; }
 .steps li { counter-increment: step; margin: 0; }
 .steps li:first-child { grid-column: 1 / -1; }
