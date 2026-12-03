@@ -204,7 +204,7 @@ body:not(.home) .band { position: relative; z-index: 1; }
 .keeper-text { display: grid; gap: 1.1rem; margin-top: 0; }
 /* The two waves from the Red Seal mark, drawn as a thin outline, frame the Crew text: as in the mark below, flipped above. */
 .flourish { display: block; width: 4.83rem; aspect-ratio: 335 / 108; background: var(--muted); -webkit-mask: url(images/brand/waves-outline.png) center / contain no-repeat; mask: url(images/brand/waves-outline.png) center / contain no-repeat; }
-.flourish-top { transform: scaleY(-1); margin-bottom: -.2rem; }
+.flourish-top { transform: scaleY(-1); margin-bottom: .15rem; }
 .flourish-bottom { margin-top: -.75rem; }
 .keeper-text p { margin: 0; font: italic 400 1.375rem/1.6 "Cormorant Garamond", "Cormorant", Garamond, Georgia, serif; }
 /* The text sits further in than the waves: 20px on computers, 20px on phones (set below). */
