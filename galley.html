@@ -11,6 +11,7 @@ cover_alt: Two hand-built wooden cutting boards fitted over the twin galley sink
 cover_position: 62% 55%
 description: 'The galley aboard Red Seal: how I cook on a small sailing boat, and every recipe I try aboard.'
 photos_pair: true
+photos_inline: true
 photos_caption: Exploring Weck jars as potential food storage
 photos:
 - image: /images/galley-stowage-jars.jpg
@@ -26,3 +27,7 @@ photos:
 
     <h2 class="label">Recipes</h2>
 {% include recipe-shelf.html %}
+
+    <h2 class="label">Galley Hacks</h2>
+{% include photos.html photos=page.photos pair=page.photos_pair caption=page.photos_caption %}
+    <p class="pager-sub"><a href="/hacks/">All hacks<span class="arrows" aria-hidden="true">→→→</span></a></p>
