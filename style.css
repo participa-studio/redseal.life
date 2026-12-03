@@ -119,7 +119,7 @@ h2.label::before {
 .elsewhere .ico .dot { fill: currentColor; stroke: none; }
 /* Urucum flower beside the Elsewhere list, as tall as the list. */
 .elsewhere-row { display: flex; align-items: flex-start; gap: 2rem; padding: 0 0 0 1.6rem; }
-.elsewhere-row .urucum { flex: none; position: relative; height: 7.5rem; width: auto; margin: -1.9rem 0 -1.3rem; color: var(--rule); transform: rotate(-9deg); }
+.elsewhere-row .urucum { flex: none; position: relative; height: 7.5rem; width: auto; margin: -1.9rem 0 -1.3rem; color: var(--muted); transform: rotate(-9deg); }
 .elsewhere-row .urucum { z-index: 1; }
 .elsewhere-row .urucum > path:first-of-type { fill: var(--paper); } /* solid petals hide the divider line behind them */
 /* The list sits as far below the divider as the title sits above it, tucked into the gap between the petals. */
