@@ -332,8 +332,8 @@ a.ch:hover { color: var(--hull); }
 .pager .pages button:disabled { color: var(--muted); opacity: .35; cursor: default; text-decoration: none; }
 /* Source lists: the publisher before the colon in grey, only the link itself is underlined. */
 .prose .src { color: var(--muted); }
-/* Galley recipe: facts box (Serves and Time only as wide as their content, Tools takes the rest), numbered steps with square photos, credit. */
-.recipe-facts { grid-template-columns: max-content max-content 1fr; }
+/* Galley recipe: facts box (Serves, Prep and Cook only as wide as their content, Tools takes the rest), numbered steps with square photos, credit. */
+.recipe-facts { grid-template-columns: max-content max-content max-content 1fr; }
 .ing-note { display: block; font: 400 .8rem/1.5 var(--mono); color: var(--muted); margin: .15rem 0 .2rem; }
 .prose .steps { list-style: none; counter-reset: step; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: 1.75rem 1.5rem; }
 .steps li { counter-increment: step; margin: 0; }
