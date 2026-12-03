@@ -37,6 +37,10 @@
   function show(n) {
     page = n;
     items.forEach(function (li, i) { li.hidden = i < (n - 1) * PER || i >= n * PER; });
+    // The last entry shown on the page drops its dashed line: the pager's own line follows.
+    items.forEach(function (li) { li.classList.remove('last-shown'); });
+    var shown = items.filter(function (li) { return !li.hidden; });
+    if (shown.length) shown[shown.length - 1].classList.add('last-shown');
     nav.textContent = '';
     var group = document.createElement('span');
     group.className = 'pages';
