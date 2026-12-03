@@ -344,3 +344,6 @@ a.ch:hover { color: var(--hull); }
 .steps p { margin: 0; }
 .steps p::before { content: counter(step, decimal-leading-zero) "  "; font: 500 .8rem/1 var(--mono); color: var(--muted); }
 .credit { font: 400 .8rem/1.6 var(--mono); color: var(--muted); }
+/* Galley shelf: the recipe list, built like the log list, with square photos. */
+.shelf .thumb { aspect-ratio: 1; }
+.shelf .logline { font: 400 .85rem/1.6 var(--mono); color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }

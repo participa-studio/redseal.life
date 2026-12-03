@@ -1,0 +1,7 @@
+{%- comment -%}Facts box for a recipe, from its front matter: serves, prep, cook, tools.{%- endcomment -%}
+    <dl class="logfields recipe-facts">
+      <div><dt>Serves</dt><dd>{{ include.p.serves }}</dd></div>
+      <div><dt>Prep</dt><dd>{{ include.p.prep }}</dd></div>
+      <div><dt>Cook</dt><dd>{{ include.p.cook }}</dd></div>
+      <div><dt>Tools</dt><dd>{{ include.p.tools }}</dd></div>
+    </dl>

@@ -1,0 +1,18 @@
+{%- comment -%}The Galley shelf: every recipe page (front matter recipe: true), A to Z. Recipes still marked noindex are left out unless include.all is set.{%- endcomment -%}
+{%- assign recipes = site.pages | where: 'recipe', true | sort: 'title' -%}
+{%- assign shown = 0 -%}
+    <ul class="entries shelf">
+{%- for r in recipes %}{% if r.noindex and include.all != true %}{% continue %}{% endif %}{% assign shown = shown | plus: 1 %}
+      <li>
+        <a href="{{ r.url }}" tabindex="-1" aria-hidden="true"><img class="thumb" src="{{ r.thumb | default: r.cover }}" alt="" loading="lazy"></a>
+        <div class="meta">
+          <span class="logline">Serves {{ r.serves }} · Prep {{ r.prep }} · Cook {{ r.cook }}</span>
+          <a href="{{ r.url }}">{{ r.title }}</a>
+          <p>{{ r.summary }}</p>
+        </div>
+      </li>
+{%- endfor %}
+    </ul>
+{%- if shown == 0 %}
+    <p class="credit">No recipes on the shelf yet. Each one goes up after I have cooked it aboard.</p>
+{%- endif %}
