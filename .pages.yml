@@ -134,6 +134,9 @@ content:
     - name: intro
       label: Intro (the line under the logo)
       type: text
+    - name: signed
+      label: Crew letter date (under the B signature)
+      type: string
     - name: crew
       label: Crew text
       type: rich-text

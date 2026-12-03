@@ -357,3 +357,7 @@ a.ch:hover { color: var(--hull); }
 
 /* Anchors: stop a little below the top edge of the window */
 section[id], [id].label { scroll-margin-top: 1.5rem; }
+
+/* Crew letter signature */
+.keeper-text p.signature { display: flex; align-items: baseline; gap: .9rem; margin-top: .2rem; font: italic 500 2.4rem/1 "Cormorant Garamond", "Cormorant", Garamond, Georgia, serif; color: var(--ink); }
+.keeper-text p.signature time { font: 400 .78rem/1 var(--mono); font-style: normal; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
