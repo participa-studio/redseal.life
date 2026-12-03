@@ -1,4 +1,16 @@
 {%- if include.photos and include.photos.size > 0 %}
+{%- if include.pair %}
+    <figure class="gallery-pair">
+      <div>
+{%- for ph in include.photos %}
+        <img src="{{ ph.image }}" alt="{{ ph.alt | escape }}" loading="lazy">
+{%- endfor %}
+      </div>
+{%- if include.caption %}
+      <figcaption>{{ include.caption }}</figcaption>
+{%- endif %}
+    </figure>
+{%- else %}
     <div class="gallery">
 {%- for ph in include.photos %}
       <figure>
@@ -9,4 +21,5 @@
       </figure>
 {%- endfor %}
     </div>
+{%- endif %}
 {%- endif %}

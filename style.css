@@ -347,3 +347,8 @@ a.ch:hover { color: var(--hull); }
 /* Galley shelf: the recipe list, built like the log list, with square photos. */
 .shelf .thumb { aspect-ratio: 1; }
 .shelf .logline { font: 400 .85rem/1.6 var(--mono); color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+/* Two photos side by side under one caption (Galley page). */
+.gallery-pair { margin: 0; }
+.gallery-pair div { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; }
+.gallery-pair img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; }
+.gallery-pair figcaption { font: 400 .78rem/1.5 var(--mono); color: var(--muted); margin-top: .4rem; }

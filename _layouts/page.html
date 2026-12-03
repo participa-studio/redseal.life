@@ -7,5 +7,5 @@ layout: default
 {% if page.standfirst %}      <p class="standfirst">{{ page.standfirst }}</p>
 {% endif %}    </div>
 {{ content }}
-{% include photos.html photos=page.photos %}
+{% include photos.html photos=page.photos pair=page.photos_pair caption=page.photos_caption %}
   </article>
