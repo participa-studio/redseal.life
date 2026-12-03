@@ -354,3 +354,6 @@ a.ch:hover { color: var(--hull); }
 .gallery-pair div { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; }
 .gallery-pair img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; }
 .gallery-pair figcaption { font: 400 .78rem/1.5 var(--mono); color: var(--muted); margin-top: .4rem; }
+
+/* Anchors: stop a little below the top edge of the window */
+section[id], [id].label { scroll-margin-top: 1.5rem; }
