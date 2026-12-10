@@ -372,3 +372,4 @@ section[id], [id].label { scroll-margin-top: 1.5rem; }
 br.narrow-only { display: none; }
 @media (max-width: 30rem) { br.narrow-only { display: inline; } }
 @media (max-width: 24rem) { .keeper-photo { grid-template-columns: 7rem 1fr; gap: .8rem; } }
+@media (max-width: 21rem) { .keeper-photo { grid-template-columns: 6rem 1fr; gap: .7rem; } }
