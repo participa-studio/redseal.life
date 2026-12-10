@@ -371,3 +371,4 @@ section[id], [id].label { scroll-margin-top: 1.5rem; }
 .keeper-photo figcaption a:hover { text-decoration-color: var(--hull); }
 br.narrow-only { display: none; }
 @media (max-width: 30rem) { br.narrow-only { display: inline; } }
+@media (max-width: 24rem) { .keeper-photo { grid-template-columns: 8rem 1fr; gap: .8rem; } .keeper-photo figcaption { font-size: .72rem; } }
