@@ -366,5 +366,7 @@ section[id], [id].label { scroll-margin-top: 1.5rem; }
 .keeper-text p.signature time { display: block; }
 @media (max-width: 30rem) { .keeper-text br.wide-only { display: none; } .keeper-text p.signature { margin-top: 2.6rem; margin-left: 75%; } }
 .keeper-photo figcaption { font: 400 .85rem/1.6 var(--mono); color: var(--muted); text-transform: uppercase; letter-spacing: .04em; margin-top: .6rem; text-align: center; }
-@media (max-width: 30rem) { .keeper-photo figcaption { text-align: left; } .keeper-photo { width: auto; display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; align-items: end; } .keeper-photo figcaption { margin: 0 0 .4rem; } }
+@media (max-width: 30rem) { .keeper-photo figcaption { text-align: left; } .keeper-photo { width: auto; display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; align-items: center; } .keeper-photo figcaption { margin: 0; } }
 .keeper-photo figcaption a { color: inherit; }
+br.narrow-only { display: none; }
+@media (max-width: 30rem) { br.narrow-only { display: inline; } }
