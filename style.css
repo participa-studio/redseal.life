@@ -171,7 +171,7 @@ body:not(.home) .band { position: relative; z-index: 1; }
 }
 /* Brand on the band: a round red shield with the wolf and seal in white on the left, standing out above and below; the words in white on the band itself. */
 .brand { margin: 0; line-height: 0; }
-.brand a { display: flex; align-items: center; gap: .3rem; text-decoration: none; }
+.brand a, .brand .brand-in { display: flex; align-items: center; gap: .3rem; text-decoration: none; }
 .shield {
   flex: none; width: 5.25rem; aspect-ratio: 1; border-radius: 50%; overflow: hidden;
   background: #7e151a;
@@ -188,7 +188,7 @@ body:not(.home) .band { position: relative; z-index: 1; }
 .home .band { height: calc(6.4 * var(--u)); }
 .home .shield { width: calc(12.5 * var(--u)); }
 .home .wordmark { height: calc(4.2 * var(--u)); }
-.home .brand a { gap: calc(.6 * var(--u)); }
+.home .brand a, .home .brand .brand-in { gap: calc(.6 * var(--u)); }
 .home .wrap { padding-top: 4.5rem; }
 /* Phones: the intro line starts in line with the text inside the box below it. */
 @media (max-width: 39.99rem) { .home .mast .lede { padding-inline: calc(.9rem + 1px); } }
