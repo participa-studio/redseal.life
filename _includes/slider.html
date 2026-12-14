@@ -1,0 +1,17 @@
+{%- comment -%}Photo slider (14 Dec 2026), copied from the Participa core slider: one photo at a time, swipe on phones,
+arrows, dots and left/right keys on desktop. Use: {% include slider.html photos=page.cemetery label="..." %}
+Each photo: image, alt, caption, optional position (object-position, e.g. 50% 75%).{%- endcomment -%}
+{%- if include.photos and include.photos.size > 0 %}
+    <div class="slider" aria-roledescription="carousel" aria-label="{{ include.label | default: 'Photos' | escape }}">
+      <div class="slider__track">
+{%- for ph in include.photos %}
+        <figure class="slider__slide">
+          <img src="{{ ph.image }}" alt="{{ ph.alt | escape }}" loading="lazy"{% if ph.position %} style="object-position: {{ ph.position }}"{% endif %}>
+{%- if ph.caption %}
+          <figcaption>{{ ph.caption }}</figcaption>
+{%- endif %}
+        </figure>
+{%- endfor %}
+      </div>
+    </div>
+{%- endif %}
